@@ -177,6 +177,7 @@ async function main() {
       <pubDate>${new Date(r.updatedAt).toUTCString()}</pubDate>
     </item>`).join("");
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://gitrate.pages.dev/rss.xsl"?>
 <rss version="2.0">
   <channel>
     <title>GitRate — Latest FOSS Reviews</title>
