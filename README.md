@@ -1,6 +1,6 @@
 # foss-reviews-db
 
-Public Git-backed database and automation pipeline for **GitRate** (`https://shreyagarwal72.github.io/GitRate/`).
+Public Git-backed database and automation pipeline for **GitRate** (`https://gitrate.pages.dev/`).
 
 This repository stores review records, Shields.io badge endpoints, and the master repository index. The web frontend lives in [`shreyagarwal72/GitRate`](https://github.com/shreyagarwal72/GitRate).
 
