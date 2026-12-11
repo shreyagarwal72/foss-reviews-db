@@ -59,10 +59,21 @@ async function main() {
   }
 
   const sections = parseIssueBody(ISSUE_BODY);
-  const repo = (sections["Repository (owner/repo)"] || "").trim();
+  let repo = (sections["Repository (owner/repo)"] || "").trim();
   if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo)) {
     fail("Invalid repository format. Expected owner/repo.");
   }
+
+  // Normalize owner/repo casing via GitHub API
+  try {
+    const repoRes = await fetch(`https://api.github.com/repos/${repo}`, {
+      headers: GITHUB_TOKEN ? { Authorization: `Bearer ${GITHUB_TOKEN}` } : {},
+    });
+    if (repoRes.ok) {
+      const repoJson = await repoRes.json();
+      if (repoJson.full_name) repo = repoJson.full_name;
+    }
+  } catch {}
 
   const rating = Number.parseInt(sections["Rating (1-5)"], 10);
   if (Number.isNaN(rating) || rating < 1 || rating > 5) {
@@ -156,6 +167,24 @@ async function main() {
   }
   index.repos.sort((a, b) => b.averageRating - a.averageRating || b.reviewCount - a.reviewCount);
   fs.writeFileSync("index.json", JSON.stringify(index, null, 2) + "\n");
+
+  // Generate RSS feed.xml
+  const feedItems = index.repos.slice(0, 20).map((r) => `
+    <item>
+      <title>${r.repo} — ★ ${r.averageRating}/5 (${r.reviewCount} reviews)</title>
+      <link>https://gitrate.pages.dev/?repo=${r.repo}</link>
+      <guid>https://gitrate.pages.dev/?repo=${r.repo}#${r.updatedAt}</guid>
+      <pubDate>${new Date(r.updatedAt).toUTCString()}</pubDate>
+    </item>`).join("");
+  const rss = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GitRate — Latest FOSS Reviews</title>
+    <link>https://gitrate.pages.dev/</link>
+    <description>Community-driven 1-5 star ratings for GitHub and F-Droid apps.</description>${feedItems}
+  </channel>
+</rss>\n`;
+  fs.writeFileSync("feed.xml", rss);
 
   setOutput("valid", "true");
   setOutput("repo", repo);
