@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -17,83 +17,201 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310b981'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23020617' font-family='sans-serif' font-weight='bold'%3E%E2%98%85%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen">
-  <div class="max-w-4xl mx-auto px-4 py-10">
-    <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
-      <div>
-        <h1 class="text-3xl font-bold tracking-tight flex items-center gap-2">
-          <span class="text-emerald-400">★</span> GitRate
-        </h1>
-        <p class="text-slate-400 text-sm mt-1">Real ratings &amp; reviews for GitHub &amp; F-Droid apps — beyond just stars.</p>
-      </div>
-      <a id="new-review-btn" href="#" target="_blank"
-         class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-medium text-sm transition">
-        + Submit a Review
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <!-- Top Nav -->
+  <nav class="sticky top-0 z-30 backdrop-blur-md bg-slate-950/80 border-b border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 font-bold text-xl tracking-tight">
+        <span class="w-8 h-8 rounded-lg bg-emerald-500 text-slate-950 flex items-center justify-center text-base shadow-lg shadow-emerald-500/20">★</span>
+        <span>GitRate</span>
       </a>
-    </header>
-
-    <div class="mb-6">
-      <input id="search" type="text" placeholder="Search by owner/repo..."
-             class="w-full px-4 py-2.5 rounded-lg bg-slate-900 border border-slate-800 focus:outline-none focus:border-emerald-500 text-sm" />
+      <a id="new-review-btn" href="#" target="_blank"
+         class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-emerald-500/20">
+        <span>+ Submit Review</span>
+      </a>
     </div>
+  </nav>
 
-    <div id="repo-list" class="grid gap-4"></div>
+  <main class="max-w-5xl mx-auto px-4 py-8 sm:py-12">
+    <!-- Hero -->
+    <section class="mb-8">
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+        Real ratings for <span class="text-emerald-400">GitHub &amp; F-Droid</span> apps
+      </h1>
+      <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+        Community-driven 1–5 star ratings, version-aware reviews, and quick tags — going beyond raw GitHub stars.
+      </p>
 
-    <footer class="mt-16 pt-6 border-t border-slate-900 text-center text-xs text-slate-500">
-      GitRate · Open-source community reviews powered by GitHub
-    </footer>
+      <!-- Stats -->
+      <div class="flex flex-wrap gap-3 mt-5">
+        <div class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300">
+          <span id="stat-repos" class="font-bold text-white text-sm">0</span> Repositories Rated
+        </div>
+        <div class="px-3.5 py-2 rounded-xl bg-slate-900/90 border border-slate-800 text-xs text-slate-300">
+          <span id="stat-reviews" class="font-bold text-white text-sm">0</span> Total Reviews
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Sort -->
+    <section class="flex flex-col sm:flex-row gap-3 mb-6">
+      <div class="relative flex-1">
+        <svg class="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/>
+        </svg>
+        <input id="search" type="text" placeholder="Search repositories (e.g. Neo-Store, spectra)..."
+               class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-900 border border-slate-800 focus:outline-none focus:border-emerald-500 text-sm text-slate-100 placeholder-slate-500 transition" />
+      </div>
+      <select id="sort" class="px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-800 focus:outline-none focus:border-emerald-500 text-sm text-slate-200">
+        <option value="rating">Highest Rated</option>
+        <option value="reviews">Most Reviewed</option>
+        <option value="recent">Recently Updated</option>
+      </select>
+    </section>
+
+    <!-- Repo Grid -->
+    <section id="repo-list" class="grid gap-4 sm:grid-cols-2">
+      <div class="col-span-full py-12 text-center text-slate-500 text-sm">Loading repositories...</div>
+    </section>
+  </main>
+
+  <!-- Reviews Modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="p-5 border-b border-slate-800 flex items-center justify-between gap-4">
+        <div>
+          <h2 id="modal-title" class="text-lg font-bold text-white"></h2>
+          <p id="modal-sub" class="text-xs text-slate-400 mt-0.5"></p>
+        </div>
+        <button id="modal-close" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">✕</button>
+      </div>
+      <div id="modal-body" class="p-5 overflow-y-auto space-y-4"></div>
+    </div>
   </div>
 
+  <footer class="max-w-5xl mx-auto px-4 mt-16 py-6 border-t border-slate-900 text-center text-xs text-slate-500">
+    GitRate · Open-source community reviews powered by GitHub
+  </footer>
+
   <script>
-    // Replace with your GitHub username/repo once pushed
     const DB_REPO = "shreyagarwal72/foss-reviews-db";
     const RAW_BASE = `https://raw.githubusercontent.com/${DB_REPO}/main`;
 
     document.getElementById("new-review-btn").href =
       `https://github.com/${DB_REPO}/issues/new?template=submit-review.yml`;
 
+    let allRepos = [];
+
+    async function fetchIndex() {
+      const url = `${RAW_BASE}/index.json?t=${Date.now()}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    }
+
     async function loadIndex() {
       try {
-        // Fallback to local ../index.json when testing locally
-        const res = await fetch("../index.json").catch(() => fetch(`${RAW_BASE}/index.json`));
-        const data = await res.json();
-        renderList(data.repos || []);
-        document.getElementById("search").addEventListener("input", (e) => {
-          const q = e.target.value.toLowerCase();
-          renderList((data.repos || []).filter((r) => r.repo.toLowerCase().includes(q)));
-        });
+        const data = await fetchIndex();
+        allRepos = data.repos || [];
+        document.getElementById("stat-repos").textContent = allRepos.length;
+        document.getElementById("stat-reviews").textContent =
+          allRepos.reduce((sum, r) => sum + (r.reviewCount || 0), 0);
+        applyFilters();
       } catch (err) {
         document.getElementById("repo-list").innerHTML =
-          `<p class="text-slate-400 text-sm">Could not load index.json yet.</p>`;
+          `<div class="col-span-full p-6 rounded-xl bg-slate-900 border border-red-900/50 text-center text-red-400 text-sm">
+            Could not load index.json (${err.message}).
+          </div>`;
       }
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("search").value.toLowerCase();
+      const sort = document.getElementById("sort").value;
+      let list = allRepos.filter((r) => r.repo.toLowerCase().includes(q));
+      if (sort === "rating") list.sort((a, b) => b.averageRating - a.averageRating || b.reviewCount - a.reviewCount);
+      if (sort === "reviews") list.sort((a, b) => b.reviewCount - a.reviewCount || b.averageRating - a.averageRating);
+      if (sort === "recent") list.sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt));
+      renderList(list);
     }
 
     function renderList(repos) {
       const container = document.getElementById("repo-list");
       if (!repos.length) {
-        container.innerHTML = `<p class="text-slate-400 text-sm">No matching repositories found.</p>`;
+        container.innerHTML = `<div class="col-span-full py-12 text-center text-slate-500 text-sm">No matching repositories found.</div>`;
         return;
       }
       container.innerHTML = repos.map((r) => `
-        <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-4">
-          <div>
-            <a href="https://github.com/${r.repo}" target="_blank"
-               class="text-lg font-semibold text-emerald-400 hover:underline">${r.repo}</a>
-            <p class="text-xs text-slate-400 mt-1">${r.reviewCount} review(s) · Updated ${new Date(r.updatedAt).toLocaleDateString()}</p>
-          </div>
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-full bg-slate-800 text-amber-400 font-semibold text-sm">
+        <article class="p-5 rounded-2xl bg-slate-900/90 border border-slate-800 hover:border-slate-700 transition flex flex-col justify-between gap-4">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <a href="https://github.com/${r.repo}" target="_blank"
+                 class="text-base font-bold text-white hover:text-emerald-400 transition truncate block">
+                ${r.repo}
+              </a>
+              <p class="text-xs text-slate-400 mt-1">
+                ${r.reviewCount} ${r.reviewCount === 1 ? "review" : "reviews"} · Updated ${new Date(r.updatedAt).toLocaleDateString()}
+              </p>
+            </div>
+            <span class="shrink-0 px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-500/20 text-amber-400 font-bold text-sm">
               ★ ${r.averageRating}
             </span>
+          </div>
+          <div class="flex items-center gap-2 pt-2 border-t border-slate-800/80">
+            <button onclick="openReviews('${r.repo}')"
+                    class="flex-1 text-xs font-medium px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+              Read Reviews
+            </button>
             <a href="https://github.com/${DB_REPO}/issues/new?template=submit-review.yml&title=${encodeURIComponent('[Review] ' + r.repo)}"
                target="_blank"
-               class="text-xs px-3 py-1.5 rounded-lg border border-slate-700 hover:border-slate-500 transition">
+               class="text-xs font-medium px-3 py-2 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 border border-emerald-500/20 transition">
               Rate
             </a>
           </div>
-        </div>
+        </article>
       `).join("");
     }
+
+    async function openReviews(repo) {
+      const modal = document.getElementById("modal");
+      const body = document.getElementById("modal-body");
+      document.getElementById("modal-title").textContent = repo;
+      document.getElementById("modal-sub").textContent = "Loading reviews...";
+      body.innerHTML = `<p class="text-slate-400 text-sm">Fetching reviews...</p>`;
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      try {
+        const res = await fetch(`${RAW_BASE}/reviews/${repo}.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("No detailed reviews file yet.");
+        const data = await res.json();
+        document.getElementById("modal-sub").textContent = `★ ${data.averageRating} average · ${data.reviewCount} review(s)`;
+        body.innerHTML = (data.reviews || []).map((rev) => `
+          <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 text-xs text-slate-400">
+                <span class="font-semibold text-slate-200">@${rev.author}</span>
+                ${rev.version ? `<span class="px-2 py-0.5 rounded bg-slate-800 text-slate-300">${rev.version}</span>` : ""}
+              </div>
+              <span class="text-amber-400 font-bold text-xs">★ ${rev.rating}/5</span>
+            </div>
+            <h3 class="font-semibold text-white text-sm">${rev.title}</h3>
+            <p class="text-slate-300 text-sm leading-relaxed">${rev.body}</p>
+            ${rev.tags?.length ? `<div class="flex flex-wrap gap-1.5 pt-1">${rev.tags.map(t => `<span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">${t}</span>`).join("")}</div>` : ""}
+          </div>
+        `).join("") || `<p class="text-slate-400 text-sm">No reviews yet.</p>`;
+      } catch (err) {
+        document.getElementById("modal-sub").textContent = "Preview";
+        body.innerHTML = `<p class="text-slate-400 text-sm">${err.message}</p>`;
+      }
+    }
+
+    document.getElementById("modal-close").onclick = () => {
+      document.getElementById("modal").classList.add("hidden");
+      document.getElementById("modal").classList.remove("flex");
+    };
+    document.getElementById("search").addEventListener("input", applyFilters);
+    document.getElementById("sort").addEventListener("change", applyFilters);
 
     loadIndex();
   </script>
