@@ -3,15 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FOSS Reviews — Rate & Review GitHub Repos</title>
+  <title>GitRate — Community Ratings &amp; Reviews for GitHub &amp; F-Droid</title>
+  <meta name="description" content="GitRate brings real 1-5 star ratings, version-aware reviews, and maintenance health to GitHub repositories and F-Droid apps — going beyond raw star counts." />
+  <meta name="keywords" content="GitRate, GitHub reviews, F-Droid ratings, open source app reviews, FOSS, Orion Store" />
+  <meta name="theme-color" content="#020617" />
+  <meta property="og:title" content="GitRate — Rate &amp; Review GitHub &amp; F-Droid Apps" />
+  <meta property="og:description" content="Real ratings, version-aware reviews, and maintenance health for open-source repositories." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GitRate" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="GitRate — Rate &amp; Review GitHub &amp; F-Droid Apps" />
+  <meta name="twitter:description" content="Real ratings, version-aware reviews, and maintenance health for open-source repositories." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310b981'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23020617' font-family='sans-serif' font-weight='bold'%3E%E2%98%85%3C/text%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen">
   <div class="max-w-4xl mx-auto px-4 py-10">
     <header class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
       <div>
-        <h1 class="text-3xl font-bold tracking-tight">FOSS Reviews</h1>
-        <p class="text-slate-400 text-sm mt-1">Community ratings &amp; reviews for GitHub &amp; F-Droid apps</p>
+        <h1 class="text-3xl font-bold tracking-tight flex items-center gap-2">
+          <span class="text-emerald-400">★</span> GitRate
+        </h1>
+        <p class="text-slate-400 text-sm mt-1">Real ratings &amp; reviews for GitHub &amp; F-Droid apps — beyond just stars.</p>
       </div>
       <a id="new-review-btn" href="#" target="_blank"
          class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-medium text-sm transition">
@@ -25,6 +38,10 @@
     </div>
 
     <div id="repo-list" class="grid gap-4"></div>
+
+    <footer class="mt-16 pt-6 border-t border-slate-900 text-center text-xs text-slate-500">
+      GitRate · Open-source community reviews powered by GitHub
+    </footer>
   </div>
 
   <script>
