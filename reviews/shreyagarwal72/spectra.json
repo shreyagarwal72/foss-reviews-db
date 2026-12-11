@@ -1,0 +1,21 @@
+{
+  "repo": "shreyagarwal72/spectra",
+  "averageRating": 5,
+  "reviewCount": 1,
+  "reviews": [
+    {
+      "id": "issue-3",
+      "author": "shreyagarwal72",
+      "rating": 5,
+      "version": "v2.5",
+      "tags": [
+        "Lightweight",
+        "No Trackers",
+        "Great UI"
+      ],
+      "title": "Op",
+      "body": "Testing",
+      "createdAt": "2026-12-11T17:40:18.575Z"
+    }
+  ]
+}
