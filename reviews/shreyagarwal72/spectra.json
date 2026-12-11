@@ -4,18 +4,20 @@
   "reviewCount": 1,
   "reviews": [
     {
-      "id": "issue-3",
+      "id": "issue-1",
       "author": "shreyagarwal72",
       "rating": 5,
       "version": "v2.5",
       "tags": [
         "Lightweight",
         "No Trackers",
-        "Great UI"
+        "Great UI",
+        "Active Dev"
       ],
-      "title": "Op",
-      "body": "Testing",
-      "createdAt": "2026-12-11T17:40:18.575Z"
+      "title": "Best m3e ui and featured app overall",
+      "body": "Best Android app",
+      "createdAt": "2026-12-11T17:40:18.575Z",
+      "updatedAt": "2026-12-11T17:43:34.866Z"
     }
   ]
 }
