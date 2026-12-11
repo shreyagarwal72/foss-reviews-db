@@ -37,6 +37,19 @@ async function checkAccountAge(username) {
   return ageDays >= 14;
 }
 
+async function checkContributor(repo, username) {
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}/commits?author=${username}&per_page=1`, {
+      headers: GITHUB_TOKEN ? { Authorization: `Bearer ${GITHUB_TOKEN}` } : {},
+    });
+    if (!res.ok) return false;
+    const commits = await res.json();
+    return Array.isArray(commits) && commits.length > 0;
+  } catch {
+    return false;
+  }
+}
+
 async function main() {
   if (!ISSUE_BODY || !ISSUE_USER) fail("Missing issue metadata.");
 
@@ -83,9 +96,11 @@ async function main() {
   const now = new Date().toISOString();
   const existingIdx = data.reviews.findIndex((r) => r.author === ISSUE_USER);
 
+  const isContributor = await checkContributor(repo, ISSUE_USER);
   const entry = {
     id: `issue-${ISSUE_NUMBER}`,
     author: ISSUE_USER,
+    contributor: isContributor || undefined,
     rating,
     version: version || undefined,
     tags,
