@@ -1,0 +1,65 @@
+name: Submit or Update Review
+description: Rate and review a GitHub / F-Droid repository
+title: "[Review] "
+labels: ["review"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository (owner/repo)
+      description: "Exact GitHub repository path, e.g. NeoApplications/Neo-Store"
+      placeholder: "owner/repo"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Rating (1-5)
+      options:
+        - "5"
+        - "4"
+        - "3"
+        - "2"
+        - "1"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: App / Release Version (optional)
+      description: "Which version did you test?"
+      placeholder: "v1.0.0"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: tags
+    attributes:
+      label: Quick Tags
+      options:
+        - label: Lightweight
+        - label: No Trackers
+        - label: Great UI
+        - label: Active Dev
+        - label: Abandoned
+        - label: Crashy
+        - label: Needs Root/Shizuku
+
+  - type: input
+    id: title
+    attributes:
+      label: Review Title
+      placeholder: "Short summary of your experience"
+    validations:
+      required: true
+
+  - type: textarea
+    id: body
+    attributes:
+      label: Review Details
+      description: "Share what works well, what doesn't, or any tips."
+      placeholder: "Works great on Android 14..."
+    validations:
+      required: true

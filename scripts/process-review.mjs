@@ -1,0 +1,149 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const { GITHUB_TOKEN, ISSUE_NUMBER, ISSUE_USER, ISSUE_BODY, GITHUB_OUTPUT } = process.env;
+
+function setOutput(key, value) {
+  if (GITHUB_OUTPUT) {
+    fs.appendFileSync(GITHUB_OUTPUT, `${key}=${value}\n`);
+  }
+}
+
+function fail(reason) {
+  setOutput("valid", "false");
+  setOutput("error", reason);
+  console.error("Validation failed:", reason);
+  process.exit(0);
+}
+
+function parseIssueBody(body) {
+  const sections = {};
+  const parts = body.split(/^### /m).slice(1);
+  for (const part of parts) {
+    const [heading, ...rest] = part.split("\n");
+    sections[heading.trim()] = rest.join("\n").trim();
+  }
+  return sections;
+}
+
+async function checkAccountAge(username) {
+  const res = await fetch(`https://api.github.com/users/${username}`, {
+    headers: GITHUB_TOKEN ? { Authorization: `Bearer ${GITHUB_TOKEN}` } : {},
+  });
+  if (!res.ok) return true; // skip if rate-limited
+  const user = await res.json();
+  const created = new Date(user.created_at).getTime();
+  const ageDays = (Date.now() - created) / (1000 * 60 * 60 * 24);
+  return ageDays >= 14;
+}
+
+async function main() {
+  if (!ISSUE_BODY || !ISSUE_USER) fail("Missing issue metadata.");
+
+  const isOldEnough = await checkAccountAge(ISSUE_USER);
+  if (!isOldEnough) {
+    fail("GitHub account must be at least 14 days old to submit reviews.");
+  }
+
+  const sections = parseIssueBody(ISSUE_BODY);
+  const repo = (sections["Repository (owner/repo)"] || "").trim();
+  if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo)) {
+    fail("Invalid repository format. Expected owner/repo.");
+  }
+
+  const rating = Number.parseInt(sections["Rating (1-5)"], 10);
+  if (Number.isNaN(rating) || rating < 1 || rating > 5) {
+    fail("Rating must be between 1 and 5.");
+  }
+
+  const versionRaw = sections["App / Release Version (optional)"] || "";
+  const version = versionRaw === "_No response_" ? "" : versionRaw.trim();
+
+  const tagsRaw = sections["Quick Tags"] || "";
+  const tags = tagsRaw
+    .split("\n")
+    .filter((line) => line.trim().startsWith("- [X]") || line.trim().startsWith("- [x]"))
+    .map((line) => line.replace(/^- \[[xX]\]\s*/, "").trim());
+
+  const title = (sections["Review Title"] || "").trim();
+  const body = (sections["Review Details"] || "").trim();
+  if (!title || !body || title === "_No response_" || body === "_No response_") {
+    fail("Review title and details are required.");
+  }
+
+  const [owner, name] = repo.split("/");
+  const reviewFile = path.join("reviews", owner, `${name}.json`);
+  fs.mkdirSync(path.dirname(reviewFile), { recursive: true });
+
+  let data = { repo, averageRating: 0, reviewCount: 0, reviews: [] };
+  if (fs.existsSync(reviewFile)) {
+    data = JSON.parse(fs.readFileSync(reviewFile, "utf8"));
+  }
+
+  const now = new Date().toISOString();
+  const existingIdx = data.reviews.findIndex((r) => r.author === ISSUE_USER);
+
+  const entry = {
+    id: `issue-${ISSUE_NUMBER}`,
+    author: ISSUE_USER,
+    rating,
+    version: version || undefined,
+    tags,
+    title,
+    body,
+    createdAt: existingIdx >= 0 ? data.reviews[existingIdx].createdAt : now,
+    updatedAt: existingIdx >= 0 ? now : undefined,
+  };
+
+  if (existingIdx >= 0) {
+    data.reviews[existingIdx] = entry;
+  } else {
+    data.reviews.push(entry);
+  }
+
+  const sum = data.reviews.reduce((acc, r) => acc + r.rating, 0);
+  data.reviewCount = data.reviews.length;
+  data.averageRating = Number((sum / data.reviewCount).toFixed(2));
+
+  fs.writeFileSync(reviewFile, JSON.stringify(data, null, 2) + "\n");
+
+  // Write Shields.io endpoint badge
+  const badgeFile = path.join("badges", owner, `${name}.json`);
+  fs.mkdirSync(path.dirname(badgeFile), { recursive: true });
+  const color =
+    data.averageRating >= 4 ? "brightgreen" : data.averageRating >= 3 ? "yellow" : "red";
+  fs.writeFileSync(
+    badgeFile,
+    JSON.stringify({
+      schemaVersion: 1,
+      label: "FOSS Rating",
+      message: `${data.averageRating}/5 (${data.reviewCount})`,
+      color,
+    }) + "\n"
+  );
+
+  // Rebuild index.json
+  const index = fs.existsSync("index.json")
+    ? JSON.parse(fs.readFileSync("index.json", "utf8"))
+    : { repos: [] };
+
+  const idxEntry = {
+    repo,
+    averageRating: data.averageRating,
+    reviewCount: data.reviewCount,
+    updatedAt: now,
+  };
+  const pos = index.repos.findIndex((r) => r.repo === repo);
+  if (pos >= 0) {
+    index.repos[pos] = idxEntry;
+  } else {
+    index.repos.push(idxEntry);
+  }
+  index.repos.sort((a, b) => b.averageRating - a.averageRating || b.reviewCount - a.reviewCount);
+  fs.writeFileSync("index.json", JSON.stringify(index, null, 2) + "\n");
+
+  setOutput("valid", "true");
+  setOutput("repo", repo);
+}
+
+main();
