@@ -1,0 +1,23 @@
+{
+  "repo": "shreyagarwal72/GitRate",
+  "averageRating": 5,
+  "reviewCount": 1,
+  "reviews": [
+    {
+      "id": "issue-6",
+      "author": "shreyagarwal72",
+      "rating": 5,
+      "platform": "None",
+      "version": "v1.0",
+      "tags": [
+        "Lightweight",
+        "No Trackers",
+        "Great UI",
+        "Active Dev"
+      ],
+      "title": "Greetings",
+      "body": "Hello , dev is here and welcoming every user who are here to rate their favourite apps",
+      "createdAt": "2026-12-11T19:39:08.001Z"
+    }
+  ]
+}
