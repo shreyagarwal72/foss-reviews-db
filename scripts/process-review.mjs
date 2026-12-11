@@ -64,11 +64,14 @@ async function main() {
     fail("Invalid repository format. Expected owner/repo.");
   }
 
-  // Normalize owner/repo casing via GitHub API
+  // Normalize owner/repo casing & verify repo exists on GitHub
   try {
     const repoRes = await fetch(`https://api.github.com/repos/${repo}`, {
       headers: GITHUB_TOKEN ? { Authorization: `Bearer ${GITHUB_TOKEN}` } : {},
     });
+    if (repoRes.status === 404) {
+      fail(`Repository "${repo}" was not found on GitHub.`);
+    }
     if (repoRes.ok) {
       const repoJson = await repoRes.json();
       if (repoJson.full_name) repo = repoJson.full_name;
@@ -110,12 +113,19 @@ async function main() {
     fail(`@${ISSUE_USER} has already reviewed ${repo}. Multiple reviews for the same app are not allowed.`);
   }
 
+  const platformRaw = sections["Platform"] || "";
+  const platform = platformRaw === "_No response_" ? "" : platformRaw.trim();
+  const recommendRaw = sections["Would you recommend this?"] || "";
+  const recommended = recommendRaw === "Yes" ? true : recommendRaw === "No" ? false : undefined;
+
   const isContributor = await checkContributor(repo, ISSUE_USER);
   const entry = {
     id: `issue-${ISSUE_NUMBER}`,
     author: ISSUE_USER,
     contributor: isContributor || undefined,
     rating,
+    platform: platform || undefined,
+    recommended,
     version: version || undefined,
     tags,
     title,
@@ -187,6 +197,7 @@ async function main() {
 
   setOutput("valid", "true");
   setOutput("repo", repo);
+  setOutput("rating", String(rating));
 }
 
 main();

@@ -25,6 +25,28 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - "Android"
+        - "Desktop"
+        - "CLI / Web"
+        - "Library"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: recommend
+    attributes:
+      label: Would you recommend this?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: false
+
   - type: input
     id: version
     attributes:
