@@ -175,6 +175,7 @@ async function main() {
   }
   index.repos.sort((a, b) => b.averageRating - a.averageRating || b.reviewCount - a.reviewCount);
   fs.writeFileSync("index.json", JSON.stringify(index, null, 2) + "\n");
+  fs.writeFileSync("index-top.json", JSON.stringify({ repos: index.repos.slice(0, 100) }, null, 2) + "\n");
 
   // Generate RSS feed.xml
   const feedItems = index.repos.slice(0, 20).map((r) => `

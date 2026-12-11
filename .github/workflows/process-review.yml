@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add reviews/ badges/ index.json feed.xml
+          git add reviews/ badges/ index.json index-top.json feed.xml
           git commit -m "chore: update review for ${{ steps.process.outputs.repo }} by @${{ github.event.issue.user.login }}"
           git push
 
