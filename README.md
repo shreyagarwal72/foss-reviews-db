@@ -2,7 +2,7 @@
 
 Community-driven 1–5 star ratings and version-aware reviews for GitHub repositories and F-Droid apps, backed entirely by GitHub.
 
-**Live Explorer:** https://shreyagarwal72.github.io/foss-reviews-db/
+**Live Explorer:** https://shreyagarwal72.github.io/GitRate/
 
 ---
 
@@ -34,7 +34,6 @@ Any reviewed repository gets a live Shields.io endpoint JSON. Add this to your p
 │   ├── ISSUE_TEMPLATE/submit-review.yml   # Structured review form
 │   └── workflows/process-review.yml       # Issue-triggered automation
 ├── badges/<owner>/<repo>.json             # Shields.io endpoint data
-├── docs/index.html                        # GitRate web explorer
 ├── reviews/<owner>/<repo>.json            # Per-repo review records
 ├── scripts/process-review.mjs             # Validation & index builder
 └── index.json                             # Master repository index
