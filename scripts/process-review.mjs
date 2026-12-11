@@ -105,7 +105,10 @@ async function main() {
   }
 
   const now = new Date().toISOString();
-  const existingIdx = data.reviews.findIndex((r) => r.author === ISSUE_USER);
+  const existingIdx = data.reviews.findIndex((r) => r.author.toLowerCase() === ISSUE_USER.toLowerCase());
+  if (existingIdx >= 0) {
+    fail(`@${ISSUE_USER} has already reviewed ${repo}. Multiple reviews for the same app are not allowed.`);
+  }
 
   const isContributor = await checkContributor(repo, ISSUE_USER);
   const entry = {
@@ -117,15 +120,10 @@ async function main() {
     tags,
     title,
     body,
-    createdAt: existingIdx >= 0 ? data.reviews[existingIdx].createdAt : now,
-    updatedAt: existingIdx >= 0 ? now : undefined,
+    createdAt: now,
   };
 
-  if (existingIdx >= 0) {
-    data.reviews[existingIdx] = entry;
-  } else {
-    data.reviews.push(entry);
-  }
+  data.reviews.push(entry);
 
   const sum = data.reviews.reduce((acc, r) => acc + r.rating, 0);
   data.reviewCount = data.reviews.length;
