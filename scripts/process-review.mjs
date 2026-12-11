@@ -133,18 +133,18 @@ async function main() {
 
   fs.writeFileSync(reviewFile, JSON.stringify(data, null, 2) + "\n");
 
-  // Write Shields.io endpoint badge
+  // Write GitRate UI-inspired Shields.io endpoint badge
   const badgeFile = path.join("badges", owner, `${name}.json`);
   fs.mkdirSync(path.dirname(badgeFile), { recursive: true });
-  const color =
-    data.averageRating >= 4 ? "brightgreen" : data.averageRating >= 3 ? "yellow" : "red";
   fs.writeFileSync(
     badgeFile,
     JSON.stringify({
       schemaVersion: 1,
-      label: "FOSS Rating",
-      message: `${data.averageRating}/5 (${data.reviewCount})`,
-      color,
+      label: "gitrate",
+      message: `★ ${data.averageRating}/5 (${data.reviewCount})`,
+      labelColor: "0A0B0D",
+      color: "D4FF3A",
+      style: "flat-square",
     }) + "\n"
   );
 
