@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>GitRate — Latest FOSS Reviews</title>
+    <link>https://gitrate.pages.dev/</link>
+    <description>Community-driven 1-5 star ratings for GitHub and F-Droid apps.</description>
+  </channel>
+</rss>
