@@ -17,7 +17,8 @@
       ],
       "title": "Greetings",
       "body": "Hello , dev is here and welcoming every user who are here to rate their favourite apps",
-      "createdAt": "2026-12-11T19:39:08.001Z"
+      "createdAt": "2026-12-11T19:39:08.001Z",
+      "helpfulCount": 0
     }
   ]
 }
