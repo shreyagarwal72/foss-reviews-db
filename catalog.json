@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T16:58:38.364Z",
-  "count": 4216,
+  "updatedAt": "2026-12-14T18:27:03.360Z",
+  "count": 4243,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -1245,6 +1245,12 @@
       "repo": "azdak919/le-radar"
     },
     {
+      "pkgId": "ca.mattmccormick.phone_sense",
+      "name": "Phone Sense",
+      "summary": "Understand your phone habits and make mindful choices about your time",
+      "repo": "mattmccormick/phone-sense"
+    },
+    {
       "pkgId": "ca.ramzan.delist",
       "name": "Delist",
       "summary": "Focus on the task at hand",
@@ -1619,7 +1625,7 @@
     {
       "pkgId": "chromahub.rhythm.app",
       "name": "Rhythm",
-      "summary": "Your Music, Your Rhythm - Privacy-first player with Material 3 design.",
+      "summary": "Your Music, Your Rhythm. A private, open source music player.",
       "repo": "cromaguy/Rhythm"
     },
     {
@@ -1900,8 +1906,8 @@
     },
     {
       "pkgId": "com.acutis.firewall",
-      "name": "Acutis Firewall",
-      "summary": "Parental control app that blocks adult content and dangerous sites on-device.",
+      "name": "Acutis: Parental Control",
+      "summary": "Free parental control for Android: block adult sites, set time limits.",
       "repo": "phasnox/acutis_firewall_android"
     },
     {
@@ -1997,7 +2003,7 @@
     {
       "pkgId": "com.aeidolon.vaultexplorer",
       "name": "Vault Explorer",
-      "summary": "Encrypted container explorer: VeraCrypt, LUKS, BitLocker, Cryptomator, gocryptfs",
+      "summary": "Open VeraCrypt, LUKS, BitLocker, Cryptomator, gocryptfs and CryFS vaults.",
       "repo": "R0b0To/VaultExplorer"
     },
     {
@@ -3177,6 +3183,12 @@
       "repo": "Bartixxx32/Opflashcontrol-app"
     },
     {
+      "pkgId": "com.bartixxx.parked",
+      "name": "Parked",
+      "summary": "Remembers your parking spot when you disconnect from your car radio.",
+      "repo": "Bartixxx32/Parked"
+    },
+    {
       "pkgId": "com.battor.freshmate",
       "name": "FreshMate",
       "summary": "Keep your food fresh — track expiry dates for everything in your fridge",
@@ -3319,6 +3331,12 @@
       "name": "Bivouac",
       "summary": "Plan multi-day hikes, relive and analyse the ones already done",
       "repo": "sebastienraison/Bivouac"
+    },
+    {
+      "pkgId": "com.bl4ckswordsman.nightjar",
+      "name": "Nightjar",
+      "summary": "Material 3 Expressive screen lock timer with a playful rising wave warning.",
+      "repo": "JoestarLabs/nightjar"
     },
     {
       "pkgId": "com.blackbox.app",
@@ -4149,6 +4167,12 @@
       "repo": "nemoXdev/CryptoSafe"
     },
     {
+      "pkgId": "com.cunibongames.recipath",
+      "name": "ReciPath",
+      "summary": "Local-first recipes, shopping lists, storage and cooking charts",
+      "repo": "Cunibon/recipath"
+    },
+    {
       "pkgId": "com.curryplayer.quicksettingssoundprofile",
       "name": "Quick Settings Sound Profile",
       "summary": "Change your sound profile (ring, vibrate, mute) via a Quick Settings tile.",
@@ -4957,6 +4981,12 @@
       "name": "EmberSpark",
       "summary": "Bitcoin Lightning client for your own self-hosted LNbits server. Open source.",
       "repo": "TrepnickKev/EmberSpark"
+    },
+    {
+      "pkgId": "com.emilioaugust.copypus",
+      "name": "Copypus",
+      "summary": "Clipboard manager that saves and organizes everything you copy",
+      "repo": "emilioaugust/Copypus"
     },
     {
       "pkgId": "com.emmanuelmess.deadlinesapp.free",
@@ -7146,7 +7176,7 @@
       "pkgId": "com.isotjs.todosian",
       "name": "Todosian",
       "summary": "Manage Obsidian todo lists. Edit Markdown files directly; no account or sync",
-      "repo": "isotjs/todosian-app"
+      "repo": "todosian/todosian-app"
     },
     {
       "pkgId": "com.ispindle.plotter",
@@ -7243,6 +7273,12 @@
       "name": "Mobile Harness",
       "summary": "AI coding, Linux terminal, files, diffs, and previews on Android",
       "repo": "techjarves/Mobile-Harness"
+    },
+    {
+      "pkgId": "com.javimetallab.deadmanshot",
+      "name": "DeadManShot",
+      "summary": "Dead man's switch: miss your check-in and it emails and acts on your PC.",
+      "repo": "javimentallab/DeadManShot"
     },
     {
       "pkgId": "com.javimetallab.morselightcrypt",
@@ -7371,12 +7407,6 @@
       "repo": "jkennethcarino/AnkiEditor"
     },
     {
-      "pkgId": "com.jksalcedo.librefind",
-      "name": "LibreFind - Find FOSS Alternatives",
-      "summary": "Discover and replace proprietary apps with FOSS alternatives",
-      "repo": "jksalcedo/librefind"
-    },
-    {
       "pkgId": "com.jksalcedo.passvault",
       "name": "PassVault",
       "summary": "A secure, lightweight, and 100% offline password manager.",
@@ -7441,6 +7471,12 @@
       "name": "NoWakeLock",
       "summary": "Control wakelocks, alarms & services ",
       "repo": "NoWakeLock/NoWakeLock"
+    },
+    {
+      "pkgId": "com.jsearra.scramblednet",
+      "name": "Scrambled Net",
+      "summary": "Connect the terminals to the server",
+      "repo": "JSearra/ScrambledNet-Webapp"
     },
     {
       "pkgId": "com.jstappdev.e6bflightcomputer",
@@ -7870,8 +7906,8 @@
     },
     {
       "pkgId": "com.leanbitlab.leantype",
-      "name": "LeanType",
-      "summary": "Private, customizable open-source keyboard with smart productivity tools",
+      "name": "LeanType Keyboard",
+      "summary": "Private open-source keyboard with gesture typing, clipboard, voice and OCR",
       "repo": "LeanBitLab/LeanType"
     },
     {
@@ -7903,6 +7939,12 @@
       "name": "Leftovers",
       "summary": "Know what's safe to spend today. A private, fast expense tracker with no ads.",
       "repo": "saisaharsh3/Leftovers"
+    },
+    {
+      "pkgId": "com.legbehindneck.wudict",
+      "name": "wuDict: Offline MDX Dictionary",
+      "summary": "Offline dictionaries: MDict, StarDict, DSL, ZIM, Slob. Works in e-book readers",
+      "repo": "wuweidict/wudict"
     },
     {
       "pkgId": "com.leinardi.ubuntucountdownwidget",
@@ -8314,8 +8356,8 @@
     },
     {
       "pkgId": "com.markreader",
-      "name": "MarkReader - Markdown Reader",
-      "summary": "Offline Markdown reader & editor for .md notes and code, with math and diagrams",
+      "name": "MarkReader - Document Reader",
+      "summary": "Document reader for Markdown, code and text files. Offline, with an editor.",
       "repo": "usamaiqb/mark-reader"
     },
     {
@@ -8806,8 +8848,8 @@
     },
     {
       "pkgId": "com.mooneva.app",
-      "name": "Mooneva Cycle – Period Tracker",
-      "summary": "Private period & cycle tracker. Offline, encrypted, no account, no ads.",
+      "name": "Mooneva Private Period Tracker",
+      "summary": "Private period & ovulation tracker. Offline, encrypted, no account, no ads.",
       "repo": "aradar46/Mooneva-Cycle-Private-Period-Tracker"
     },
     {
@@ -8979,6 +9021,12 @@
       "repo": "mzhang/cleanTimer"
     },
     {
+      "pkgId": "com.naqbu.app",
+      "name": "Naqbu",
+      "summary": "A Rogue-style ASCII roguelike in Mesopotamian myth, from Eridu down to the Abzu",
+      "repo": "lukeslp/naqbu-game"
+    },
+    {
       "pkgId": "com.nathanatos.Cuppa",
       "name": "Cuppa - Tea Timer",
       "summary": "Cuppa is a small application to time your cup of tea as it steeps.",
@@ -9019,6 +9067,18 @@
       "name": "TabGreater",
       "summary": "Track spot pairs, perpetuals and events with charts and home-screen widgets",
       "repo": "NeatCode-Labs/TabGreater"
+    },
+    {
+      "pkgId": "com.neddy.nnotes",
+      "name": "Sponka",
+      "summary": "Notebook, infinite canvas, e-reader and sketchbook in one app",
+      "repo": "NeDDy3z/Sponka"
+    },
+    {
+      "pkgId": "com.nekospeak.tts",
+      "name": "NekoSpeak",
+      "summary": "Read text aloud offline with eight bundled voices",
+      "repo": "siva-sub/NekoSpeak"
     },
     {
       "pkgId": "com.nemesis.droidcrypt",
@@ -9269,7 +9329,7 @@
     {
       "pkgId": "com.nnoidea.fitnez2",
       "name": "Fitnez2",
-      "summary": "Minimalist, offline weightlifting tracker with Material 3 UX",
+      "summary": "Private, no account, no internet weightlifting set / rep tracker",
       "repo": "nNoidea/Fitnez2"
     },
     {
@@ -9523,6 +9583,12 @@
       "name": "OSRS Wiki",
       "summary": "Unofficial Old School RuneScape wiki reader with offline save and map",
       "repo": "osrswiki/osrswiki-android"
+    },
+    {
+      "pkgId": "com.oneimpossiblethingatatime.minimalprimitives",
+      "name": "Minimal Primitives",
+      "summary": "Twenty-eight offline puzzle games, with one-switch play and pointer dwell",
+      "repo": "lukeslp/minimal-primitives"
     },
     {
       "pkgId": "com.open_usos",
@@ -9937,6 +10003,18 @@
       "name": "Planes Android",
       "summary": "Planes Android is a variant of the Battleships game for Android",
       "repo": "xxxcucus/planes"
+    },
+    {
+      "pkgId": "com.pleaseinconvenienceme.pim",
+      "name": "PIM — Please Inconvenience Me",
+      "summary": "Fight phone addiction by making distracting apps inconvenient",
+      "repo": "PleaseInconvenienceMe/pim"
+    },
+    {
+      "pkgId": "com.plhery.peekdeliverytracker",
+      "name": "Peek",
+      "summary": "Track a package from any carrier on a map, no account needed",
+      "repo": "plhery/peek-delivery-tracker"
     },
     {
       "pkgId": "com.plum0.jabralibre",
@@ -11175,6 +11253,12 @@
       "repo": "sidhant947/Colorgram"
     },
     {
+      "pkgId": "com.sidhant.colorstack",
+      "name": "Color Stack: Logic Block Sort",
+      "summary": "Push, shift, and remember hidden colors in this minimalist logic sort puzzle!",
+      "repo": "sidhant947/ColorStack"
+    },
+    {
       "pkgId": "com.sidhant.dailycrossword",
       "name": "Daily Crossword",
       "summary": "Solve classic crossword puzzles anytime! Daily challenges & offline mode",
@@ -11203,6 +11287,12 @@
       "name": "Flow: Connect Dots Puzzle",
       "summary": "Relax your brain with satisfying color line puzzles. Connect dots & clear boards",
       "repo": "sidhant947/Flow"
+    },
+    {
+      "pkgId": "com.sidhant.goose",
+      "name": "Goose: Tap & Fly Arcade",
+      "summary": "Tap to flap your wings, dodge tricky pipes, and beat your high score!",
+      "repo": "sidhant947/Goose"
     },
     {
       "pkgId": "com.sidhant.huesort",
@@ -11923,6 +12013,12 @@
       "name": "Privamatic",
       "summary": "Your phone's privacy, scored 0–100. 50 checks, no internet permission.",
       "repo": "techtrest/privamatic"
+    },
+    {
+      "pkgId": "com.tempestian.mewori",
+      "name": "Mewori",
+      "summary": "Offline daily planner, reminder manager, and personal memory diary.",
+      "repo": "tempestian/Mewori"
     },
     {
       "pkgId": "com.tengu.sharetoclipboard",
@@ -14913,6 +15009,12 @@
       "repo": "yaxarat/lingvaandroid"
     },
     {
+      "pkgId": "dev.barakah.app",
+      "name": "Barakah",
+      "summary": "Prayer times, Qibla, Quran, duas, Hijri calendar - offline",
+      "repo": "ismo-lab/barakah"
+    },
+    {
       "pkgId": "dev.bartuzen.qbitcontroller",
       "name": "qBitController",
       "summary": "Remotely control qBittorrent from any device",
@@ -15099,6 +15201,12 @@
       "repo": "Wolf-Project777/wolf-gallery"
     },
     {
+      "pkgId": "dev.engender.app",
+      "name": "engender: transition journal",
+      "summary": "Small entries, big picture",
+      "repo": "engender-app/engender"
+    },
+    {
       "pkgId": "dev.fabik.bluetoothhid",
       "name": "Bluetooth QR & Barcode to PC",
       "summary": "Enables sending QR/Barcodes to a Bluetooth Device (e.g PC) without any Software",
@@ -15115,6 +15223,12 @@
       "name": "Cambium",
       "summary": "NIP-55 signer that holds no keys: signing is proxied to a NIP-46 hardware bunker",
       "repo": "forgesworn/cambium"
+    },
+    {
+      "pkgId": "dev.gaferneira.notificapp",
+      "name": "Notificapp",
+      "summary": "Automate and extract data from your notifications, entirely on-device.",
+      "repo": "gaferneira/notificapp"
     },
     {
       "pkgId": "dev.gpxit.app",
@@ -15259,6 +15373,12 @@
       "name": "Linwood Flow Nightly",
       "summary": "Feature rich event, group and time management system",
       "repo": "LinwoodDev/Flow"
+    },
+    {
+      "pkgId": "dev.localtype.keyboard.fdroid",
+      "name": "LocalType",
+      "summary": "Offline keyboard with local predictions, accents, IPA and undoable corrections",
+      "repo": "lukeslp/localtype-android"
     },
     {
       "pkgId": "dev.lojcs.tsacdop",
@@ -15599,7 +15719,7 @@
     {
       "pkgId": "dev.vulcanlauncher",
       "name": "Vulcan",
-      "summary": "A full home screen in half a megabyte, with no internet access or trackers",
+      "summary": "Fast 0.7 MB Android launcher — no ads, no trackers, no internet access.",
       "repo": "krishnanunnir/vulcan-launcher"
     },
     {
@@ -16383,6 +16503,12 @@
       "repo": "mdecorde/BabyName"
     },
     {
+      "pkgId": "fr.ibdjournal.app",
+      "name": "IBD Journal",
+      "summary": "Private Crohn's/colitis diary: symptoms, treatments, labs. Data stays local.",
+      "repo": "Djef0o/IBD_Journal"
+    },
+    {
       "pkgId": "fr.ign.geoportail",
       "name": "Cartes IGN",
       "summary": "Discover France another way and witness the land's evolution",
@@ -16839,6 +16965,12 @@
       "repo": "anselm94/Torchie-Android"
     },
     {
+      "pkgId": "in.caffeinelabs.cassettecat",
+      "name": "CassetteCat",
+      "summary": "Privacy-first music player for local media and self-hosted streaming",
+      "repo": "samyyy2311/CassetteCat"
+    },
+    {
       "pkgId": "in.codelif.jportal.android",
       "name": "JPortal",
       "summary": "Unofficial app for the JIIT webportal: attendance, marks, grades and exams",
@@ -16895,7 +17027,7 @@
     {
       "pkgId": "info.dvkr.screenstream",
       "name": "ScreenStream",
-      "summary": "Screen streaming over HTTP",
+      "summary": "Stream your screen to web browsers (MJPEG) and RTSP players",
       "repo": "dkrivoruchko/ScreenStream"
     },
     {
@@ -17079,6 +17211,12 @@
       "repo": "CGH0S7/remail"
     },
     {
+      "pkgId": "ink.papercraft.app",
+      "name": "PaperCraft",
+      "summary": "Local-first handwriting notebook and PDF studio built in pure Rust.",
+      "repo": "Alyx-Labs/papercraft"
+    },
+    {
       "pkgId": "io.anuke.mindustry",
       "name": "Mindustry",
       "summary": "An open-ended factory management game with RTS and tower defense elements",
@@ -17165,7 +17303,7 @@
     {
       "pkgId": "io.github.RealEarthling.epoch",
       "name": "Epoch",
-      "summary": "Time display for nerds: Unix, sidereal, binary clocks & more.",
+      "summary": "Time display for nerds: Unix, sidereal, binary clocks, fuzzy time & more.",
       "repo": "RealNoitasinagro/epoch"
     },
     {
@@ -17953,6 +18091,12 @@
       "name": "Muse - Text to Speech",
       "summary": "Convert text to natural-speaking audio with custom voices and pauses",
       "repo": "kkoshin/Muse"
+    },
+    {
+      "pkgId": "io.github.kotchwane.arkitekturo",
+      "name": "Arkitekturo – Viollet-le-Duc",
+      "summary": "Medieval architecture with Viollet-le-Duc: his words and drawings, offline",
+      "repo": "kotchwane/Arkitekturo"
     },
     {
       "pkgId": "io.github.kotchwane.bonavortaro",
@@ -19693,6 +19837,12 @@
       "name": "Easy Watermark",
       "summary": "Securely, easily add a watermark to your sensitive photos.",
       "repo": "rosuH/EasyWatermark"
+    },
+    {
+      "pkgId": "me.shirobyte42.glosso",
+      "name": "Glosso",
+      "summary": "Language course that measures your pronunciation, sound by sound",
+      "repo": "IgnacioLD/glosso"
     },
     {
       "pkgId": "me.sujanpoudel.playdeals",
@@ -23477,7 +23627,7 @@
     {
       "pkgId": "org.thosp.yourlocalweather",
       "name": "Your local weather",
-      "summary": "",
+      "summary": "Application displays current weather and location wherever you are.",
       "repo": "thuryn/your-local-weather"
     },
     {
@@ -24411,6 +24561,12 @@
       "repo": "132ikl/liteshort-android"
     },
     {
+      "pkgId": "sh.unlimi.x2vx",
+      "name": "x2vx: Social media link converter",
+      "summary": "Convert X, TikTok, Bluesky and Reddit links to embed-friendly ones and copy",
+      "repo": "unlimish/x2vx-android"
+    },
+    {
       "pkgId": "shub39.momentum",
       "name": "Momentum: Daily Photo Montage",
       "summary": "Turn daily photos into a progress montage. Private, offline, automatic.",
@@ -24701,7 +24857,7 @@
     {
       "pkgId": "tech.lolli.toolbox",
       "name": "ServerBox",
-      "summary": "A server status & toolbox app using Flutter",
+      "summary": "Server monitoring and management toolkit",
       "repo": "lollipopkit/flutter_server_box"
     },
     {
@@ -25093,6 +25249,12 @@
       "name": "DSU Sideloader",
       "summary": "Easily install GSIs using Android's DSU feature",
       "repo": "VegaBobo/DSU-Sideloader"
+    },
+    {
+      "pkgId": "vibro.navigator.foss",
+      "name": "ViBRo Navigator",
+      "summary": "Offline GPS navigation with vibration guidance and BRouter routes",
+      "repo": "damianofalcioni/ViBRo-Navigator"
     },
     {
       "pkgId": "vocabletrainer.heinecke.aron.vocabletrainer",
