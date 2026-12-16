@@ -18,7 +18,12 @@
       "title": "Greetings",
       "body": "Hello , dev is here and welcoming every user who are here to rate their favourite apps",
       "createdAt": "2026-12-11T19:39:08.001Z",
-      "helpfulCount": 0
+      "helpfulCount": 0,
+      "maintainerReply": {
+        "author": "shreyagarwal72",
+        "body": "✅ Your review for **shreyagarwal72/GitRate** has been published!",
+        "updatedAt": "2026-12-16T07:02:38Z"
+      }
     }
   ]
 }
