@@ -1,0 +1,24 @@
+{
+  "repo": "jaival-11/TeleWalls",
+  "averageRating": 5,
+  "reviewCount": 1,
+  "reviews": [
+    {
+      "id": "issue-7",
+      "author": "jaival-11",
+      "contributor": true,
+      "rating": 5,
+      "platform": "Android",
+      "recommended": true,
+      "tags": [
+        "Lightweight",
+        "No Trackers",
+        "Great UI",
+        "Active Dev"
+      ],
+      "title": "Unique app which solves real problem",
+      "body": "The app is designed exactly how you expect a wallpaper app to be with all the options, and uses Telegram as a backend to store images so you have unlimited cloud storage and can have your entire library on multiple devices with not consuming your disc space. The options to categorise and manage all the wallpapers are really great, which makes it stand out from other apps which just use Telegram as a cloud storage. The app is also very intuitive and has smooth animations which makes it easy to use",
+      "createdAt": "2026-12-16T07:02:08.823Z"
+    }
+  ]
+}
