@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T13:55:58.881Z",
-  "count": 4243,
+  "updatedAt": "2026-12-17T09:13:06.666Z",
+  "count": 4249,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -5278,9 +5278,9 @@
     },
     {
       "pkgId": "com.fearmikey.garage",
-      "name": "Garage: Car Maintenance & Fuel Log",
+      "name": "Vectura Garage: Car Maintenance & Fuel Log",
       "summary": "Track car maintenance, fuel, EV charging & costs – offline, private, no ads",
-      "repo": "fearmikey/Garage"
+      "repo": "fearmikey/Vectura-Garage"
     },
     {
       "pkgId": "com.feels.feelingsApp.feels_app",
@@ -5881,6 +5881,12 @@
       "name": "Leafpad",
       "summary": "A simple, private notebook with text formatting",
       "repo": "amarradi/leafpad"
+    },
+    {
+      "pkgId": "com.git.amarradi.palatschinkencounter",
+      "name": "Pancake counter",
+      "summary": "Count your pancakes, bake them from a family recipe, count down to special days",
+      "repo": "amarradi/palatschinkencounter"
     },
     {
       "pkgId": "com.git.itdolan31.crystalpad",
@@ -6695,7 +6701,7 @@
     {
       "pkgId": "com.gwitko.conduit",
       "name": "Conduit",
-      "summary": "SSH, Mosh, SFTP & local Linux terminal",
+      "summary": "Run AI coding agents from your phone over SSH & Mosh, with tmux and SFTP",
       "repo": "gwitko/Conduit"
     },
     {
@@ -6899,7 +6905,7 @@
     {
       "pkgId": "com.heykay.snapkeymap",
       "name": "SnapKey Map",
-      "summary": "Map the Oppo Find X9 Snap Key to apps and actions",
+      "summary": "Remap the OPPO Snap Key or OnePlus Plus Key to apps and actions",
       "repo": "heykay-47/SnapKeyMap"
     },
     {
@@ -9941,7 +9947,7 @@
     {
       "pkgId": "com.phyrexianarena.app",
       "name": "21Life",
-      "summary": "Commander life counter, playgroup stats, deck history, and live match tools",
+      "summary": "Commander life tracker, decks and playgroup stats, with offline game recovery",
       "repo": "blackistoostrong/21life"
     },
     {
@@ -10627,6 +10633,12 @@
       "name": "Miroji",
       "summary": "A fast, simple, private front-camera mirror",
       "repo": "RogerioDoCarmo/mirror_app"
+    },
+    {
+      "pkgId": "com.rogeriodocarmo.morse",
+      "name": "OmniMorse",
+      "summary": "Encode. Decode. Learn. Morse by sound, light, screen or vibration.",
+      "repo": "RogerioDoCarmo/morse_app"
     },
     {
       "pkgId": "com.roguetemple.hyperroid",
@@ -11395,6 +11407,12 @@
       "name": "Queens",
       "summary": "Challenging crown-placement logic puzzle. Infinite levels. No tracking & ads.",
       "repo": "sidhant947/queens"
+    },
+    {
+      "pkgId": "com.sidhant.runny",
+      "name": "Runny: Pixel Endless Runner",
+      "summary": "Dash, double-jump & slam rogue bots in a fast, ad-free endless runner!",
+      "repo": "sidhant947/Runny"
     },
     {
       "pkgId": "com.sidhant.screwjam",
@@ -12529,6 +12547,12 @@
       "name": "Voice Keyboard",
       "summary": "Speech-to-text keyboard that uses your own Whisper API key",
       "repo": "rustemar/voice-keyboard"
+    },
+    {
+      "pkgId": "com.tzii.thysttv",
+      "name": "ThystTV",
+      "summary": "Polished third-party Twitch client: floating chat, gestures, local stats",
+      "repo": "tzii/ThystTV"
     },
     {
       "pkgId": "com.ubergeek42.WeechatAndroid",
@@ -14979,6 +15003,12 @@
       "repo": "JackRushante/argus"
     },
     {
+      "pkgId": "dev.armbat",
+      "name": "Armbat",
+      "summary": "Run 32-bit ARM apps on 64-bit only Android",
+      "repo": "dima-xd/armbat"
+    },
+    {
       "pkgId": "dev.arnv.bluke",
       "name": "Bluke",
       "summary": "Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote",
@@ -15718,8 +15748,8 @@
     },
     {
       "pkgId": "dev.vulcanlauncher",
-      "name": "Vulcan",
-      "summary": "Fast 0.7 MB Android launcher — no ads, no trackers, no internet access.",
+      "name": "Vulcan Launcher",
+      "summary": "Fast 0.7 MB Android launcher — custom icons, widgets, 0 ads, 0 internet.",
       "repo": "krishnanunnir/vulcan-launcher"
     },
     {
@@ -17589,6 +17619,12 @@
       "repo": "dcmcand/gymlog"
     },
     {
+      "pkgId": "io.github.denis201git.tgspyglass",
+      "name": "TG Spyglass",
+      "summary": "Unofficial reader for public Telegram channels with local history",
+      "repo": "Denis201-Git/TGSpyglass"
+    },
+    {
       "pkgId": "io.github.deprec8.enigmadroid",
       "name": "EnigmaDroid",
       "summary": "The smartest Enigma2 companion for Android.",
@@ -17825,7 +17861,7 @@
     {
       "pkgId": "io.github.gplaider.keliboard",
       "name": "KeliBoard",
-      "summary": "Customizable open-source keyboard",
+      "summary": "Offline, customizable open-source Android keyboard",
       "repo": "GPLaider/KeliBoard"
     },
     {
@@ -18095,7 +18131,7 @@
     {
       "pkgId": "io.github.kotchwane.arkitekturo",
       "name": "Arkitekturo – Viollet-le-Duc",
-      "summary": "Medieval architecture with Viollet-le-Duc: his words and drawings, offline",
+      "summary": "Understand medieval architecture and explore churches with Viollet-le-Duc",
       "repo": "kotchwane/Arkitekturo"
     },
     {
@@ -18790,8 +18826,8 @@
     },
     {
       "pkgId": "io.github.ukpratik.folio",
-      "name": "Folio: Doc Maker",
-      "summary": "Scan & turn photos into clean PDFs. Fits size limits. Offline, no ads.",
+      "name": "Folio: Doc Scanner & Photo PDF",
+      "summary": "Scan or turn photos into PDFs under 100 KB, 1 MB or any limit. Fully offline.",
       "repo": "ukpratik/folio"
     },
     {
@@ -20867,7 +20903,7 @@
     {
       "pkgId": "neth.iecal.curbox",
       "name": "App Blocker: Curbox Detox",
-      "summary": "App blocker and screen time tracker. Block apps, websites, reels and shorts.",
+      "summary": "Block apps, websites, reels and shorts. Screen time tracker and focus mode",
       "repo": "nethical6/curbox"
     },
     {
