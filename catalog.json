@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T08:58:18.735Z",
-  "count": 4249,
+  "updatedAt": "2026-12-21T10:05:29.831Z",
+  "count": 4246,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -351,6 +351,12 @@
       "repo": "keyholm/keyholm"
     },
     {
+      "pkgId": "app.kite",
+      "name": "Kite",
+      "summary": "A fast, native Matrix messenger",
+      "repo": "brandonp2412/Kite"
+    },
+    {
       "pkgId": "app.knotwork.android",
       "name": "Knotwork: build your agent",
       "summary": "An AI agent that runs on your phone and asks before it acts",
@@ -402,7 +408,7 @@
       "pkgId": "app.matrixrain",
       "name": "Matrix Rain Live Wallpaper",
       "summary": "Customizable Matrix code rain live wallpaper with 6 themes & true OLED black.",
-      "repo": "kush-chou/matrixrain"
+      "repo": "kushchou/matrixrain"
     },
     {
       "pkgId": "app.matthieu.cairngps",
@@ -497,7 +503,7 @@
     {
       "pkgId": "app.pagedrop",
       "name": "PageDrop",
-      "summary": "Find books and send them to your jailbroken Kindle over Wi-Fi",
+      "summary": "Send any book from your phone to a jailbroken Kindle over Wi-Fi",
       "repo": "spandan-kumar/PageDrop"
     },
     {
@@ -605,7 +611,7 @@
     {
       "pkgId": "app.simple.felicity",
       "name": "Felicity Music Player (Trial)",
-      "summary": "Advance audiophile grade offline music player.",
+      "summary": "Lossless FLAC & MP3 audio with Parametric EQ, Milkdrop visuals, and lyrics.",
       "repo": "Hamza417/Felicity"
     },
     {
@@ -623,7 +629,7 @@
     {
       "pkgId": "app.sinceus",
       "name": "Since Us",
-      "summary": "Count your days together. Private, ad-free and made for every kind of love.",
+      "summary": "Private love counter for your days together. Ad-free, for every kind of love.",
       "repo": "DerDieDasLian/sinceus"
     },
     {
@@ -875,7 +881,7 @@
     {
       "pkgId": "at.clavierhaus.claviertuner",
       "name": "Clavier Tuner",
-      "summary": "Piano tuning from the piano in front of you: measured, not assumed",
+      "summary": "Professional open source piano tuning, measured from the piano in front of you",
       "repo": "clavierhaus/clavier-tuner-foss"
     },
     {
@@ -1285,12 +1291,6 @@
       "name": "Nounours and friends",
       "summary": "Nounours the teddy bear and friends",
       "repo": "caarmen/nounours-android"
-    },
-    {
-      "pkgId": "ca.snoe.deedum",
-      "name": "deedum",
-      "summary": "A browser for the gemini protocol",
-      "repo": "snoe/deedum"
     },
     {
       "pkgId": "ca.toadlybroodle.minimalist",
@@ -2393,7 +2393,7 @@
     {
       "pkgId": "com.andsi.airlyrics",
       "name": "AirLyrics",
-      "summary": "Synced floating lyrics: online search, local imports, and word-by-word support",
+      "summary": "Synced floating lyrics: word-by-word effects, custom styles, and timing edits",
       "repo": "AirLyrics/AirLyrics"
     },
     {
@@ -3383,7 +3383,7 @@
     {
       "pkgId": "com.blogspot.developersu.ns_usbloader",
       "name": "NS-USBloader",
-      "summary": "NS-USBloader is USB/Wi-Fi data transfer helper for N Switch homebrew apps",
+      "summary": "NS-USBloader is USB/Wi-Fi data transfer helper for N Switch homebrew apps and RC",
       "repo": "developersu/ns-usbloader-mobile"
     },
     {
@@ -4573,6 +4573,12 @@
       "name": "Shaarlier",
       "summary": "Share links on Shaarli",
       "repo": "dimtion/Shaarlier"
+    },
+    {
+      "pkgId": "com.disctracker.app",
+      "name": "Disc Tracker",
+      "summary": "Local-first disc golf bag tracker with flight arcs, suggestions and scorecard",
+      "repo": "flyboy-byte/disc-tracker"
     },
     {
       "pkgId": "com.dking.crocapp",
@@ -7077,12 +7083,6 @@
       "repo": "jfoclpf/in-my-district"
     },
     {
-      "pkgId": "com.indieweb.indigenous",
-      "name": "IndiePass",
-      "summary": "IndieWeb Micropub and Microsub Client",
-      "repo": "IndiePass/indiepass-android"
-    },
-    {
       "pkgId": "com.infomaniak.drive",
       "name": "Infomaniak kDrive",
       "summary": "The most secure cloud in Europe for SMEs and private individuals.",
@@ -7855,12 +7855,6 @@
       "name": "KeePassDX Passkey Vault",
       "summary": "Manage Passkey / Password in a local and open-source vault",
       "repo": "Kunzisoft/KeePassDX"
-    },
-    {
-      "pkgId": "com.kwasow.musekit",
-      "name": "Musekit",
-      "summary": "A simple tuner and metronome, no distractions",
-      "repo": "Kwasow/Musekit"
     },
     {
       "pkgId": "com.kylecorry.trail_sense",
@@ -8944,8 +8938,8 @@
     },
     {
       "pkgId": "com.mskd.flux",
-      "name": "Flux - Local Video Player",
-      "summary": "Modern local video player and library for your movies, TV shows, and anime.",
+      "name": "Flux - Video Player & Library",
+      "summary": "FOSS Material 3 offline video player & TMDB library for movies, TV & anime.",
       "repo": "the-mskd-dev/Flux"
     },
     {
@@ -9071,7 +9065,7 @@
     {
       "pkgId": "com.neatcode.tabgreater",
       "name": "TabGreater",
-      "summary": "Track spot pairs, perpetuals and events with charts and home-screen widgets",
+      "summary": "Track spot pairs, perpetuals, events and daily indices with charts and widgets",
       "repo": "NeatCode-Labs/TabGreater"
     },
     {
@@ -10217,7 +10211,7 @@
     {
       "pkgId": "com.qralarm.app",
       "name": "NoChoice Alarm",
-      "summary": "An alarm clock you can only stop with a QR code or a math problem",
+      "summary": "Wake up with QR, math, drawing, memory or light challenges",
       "repo": "elementbrome/NoChoiceAlarm"
     },
     {
@@ -10421,7 +10415,7 @@
     {
       "pkgId": "com.rbn.qtsettings",
       "name": "QuickTile Settings",
-      "summary": "Manage Private DNS & USB Debugging via Quick Tile Settings tiles & Auto-revert.",
+      "summary": "Private DNS, USB debugging and Wi-Fi scan tiles, network rules and shortcuts.",
       "repo": "RBN-Apps/Quick-Tile-Settings"
     },
     {
@@ -12971,7 +12965,7 @@
     {
       "pkgId": "com.vortessence.mahjong",
       "name": "Mahjong Solitaire",
-      "summary": "A performance-oriented classic Mahjong Solitaire game.",
+      "summary": "Offline classic Mahjong Solitaire with daily challenges and 48 layouts.",
       "repo": "PcmciaKai/mahjong_solitaire"
     },
     {
@@ -14651,7 +14645,7 @@
     {
       "pkgId": "de.schliweb.moveapiece",
       "name": "MoveAPiece: Offline Chess",
-      "summary": "Offline chess vs Stockfish or Maia, puzzles, openings, Pegasus & Chessnut boards",
+      "summary": "Offline chess vs Stockfish or Maia, puzzles, openings, DGT & Chessnut boards",
       "repo": "egdels/moveapiece"
     },
     {
@@ -14869,6 +14863,12 @@
       "name": "Tuta Mail",
       "summary": "Encrypted email & calendar service - easy to use, secure by design.",
       "repo": "tutao/tutanota"
+    },
+    {
+      "pkgId": "de.ueen.antpod",
+      "name": "AntPod",
+      "summary": "Open-source podcast player. No accounts. No tracking. Just podcasts.",
+      "repo": "ueen/antpod"
     },
     {
       "pkgId": "de.uni_potsdam.hpi.openmensa",
@@ -15191,7 +15191,7 @@
     {
       "pkgId": "dev.dettmer.simplenotes",
       "name": "Simple Notes Sync",
-      "summary": "Offline notes & checklists, self-hosted sync. Under 5 MB, no ads, no tracking.",
+      "summary": "Offline notes & checklists, self-hosted sync. Under 6 MB, no ads, no tracking.",
       "repo": "inventory69/simple-notes-sync"
     },
     {
@@ -15325,12 +15325,6 @@
       "name": "SpamBlocker Extended (Call/SMS/Notification)",
       "summary": "Spam Call/SMS/Notification blocker",
       "repo": "KerballOne/SpamBlocker-Extended"
-    },
-    {
-      "pkgId": "dev.khoj.pitaka.fdroid",
-      "name": "Pitak",
-      "summary": "Privacy-first offline library catalogue with an encrypted lending vault",
-      "repo": "PLFIndia/pitak-x"
     },
     {
       "pkgId": "dev.kicker.hometiles",
@@ -15579,12 +15573,6 @@
       "repo": "JulioFerrero/pocket-foundry"
     },
     {
-      "pkgId": "dev.pranav.applock",
-      "name": "App Lock",
-      "summary": "Secure your sensitive apps with powerful biometric protection using AppLock!",
-      "repo": "aload0/AppLock"
-    },
-    {
       "pkgId": "dev.randombits.intervaltimer",
       "name": "Interval Timer",
       "summary": "The simplest interval timer you can imagine",
@@ -15665,7 +15653,7 @@
     {
       "pkgId": "dev.sjaramillo.nemi",
       "name": "Nemi",
-      "summary": "Life, one step at a time. A simple daily step tracker",
+      "summary": "Lightweight step counter, with step goals and browsable history",
       "repo": "sjaramillo10/Nemi"
     },
     {
@@ -15739,6 +15727,12 @@
       "name": "AFWall+",
       "summary": "Control network traffic",
       "repo": "ukanth/afwall"
+    },
+    {
+      "pkgId": "dev.vic41148.somn",
+      "name": "Somn",
+      "summary": "No wearable, no cloud, on-device - privacy-first sleep tracker",
+      "repo": "Vic-41148/somn"
     },
     {
       "pkgId": "dev.victorialauncher",
@@ -17092,7 +17086,7 @@
     },
     {
       "pkgId": "info.metadude.android.congress.schedule",
-      "name": "39C3 Schedule",
+      "name": "40C3 Schedule",
       "summary": "Conference program app for the Chaos Communication Congress",
       "repo": "EventFahrplan/EventFahrplan"
     },
@@ -17363,7 +17357,7 @@
     {
       "pkgId": "io.github.adithya_jayan.myrepertoirapp.fdroid",
       "name": "Repertoire",
-      "summary": "An app for musicians to track their repertoire and media.",
+      "summary": "Organize pieces, routines, media, and practice logs for all performers.",
       "repo": "Adithya-Jayan/MyRepertoirApp"
     },
     {
@@ -18103,12 +18097,6 @@
       "name": "Clockwork: 2FA Authenticator",
       "summary": "Offline 2FA authenticator: TOTP codes, no network permission, no accounts.",
       "repo": "keco216/clockwork"
-    },
-    {
-      "pkgId": "io.github.kennethchoinfosec.haven",
-      "name": "Haven",
-      "summary": "Isolate and run multiple instances of apps using Work Profiles",
-      "repo": "Kenneth-Cho-InfoSec/Haven"
     },
     {
       "pkgId": "io.github.ketandholakia.virc",
@@ -20997,12 +20985,6 @@
       "repo": "Mosc/Glider"
     },
     {
-      "pkgId": "no.navi.app",
-      "name": "Navi",
-      "summary": "Offline-first navigation with terrain-aware eco routing",
-      "repo": "Supermagnum/Navi"
-    },
-    {
       "pkgId": "nodo.crogers.exercisereminders",
       "name": "Exercise Reminders",
       "summary": "Notifications to do simple exercises at regular intervals.",
@@ -21025,6 +21007,12 @@
       "name": "PrivacyScanner",
       "summary": "scan installed apps and highlight privacy risks by analyzing their permission",
       "repo": "xabd/PrivacyScanner"
+    },
+    {
+      "pkgId": "norayr.am.photolightmeter",
+      "name": "Photo Light Meter",
+      "summary": "Measure ambient light and find aperture or shutter speed for your camera",
+      "repo": "norayr/photolightmeter"
     },
     {
       "pkgId": "now.abhi.graycie",
@@ -23053,12 +23041,6 @@
       "name": "PlayHex",
       "summary": "Play Hex board game online",
       "repo": "playhex/playhex"
-    },
-    {
-      "pkgId": "org.pocketworkstation.pckeyboard",
-      "name": "Hacker's Keyboard",
-      "summary": "Four- or five-row soft-keyboard",
-      "repo": "klausw/hackerskeyboard"
     },
     {
       "pkgId": "org.poul.bits.android",
