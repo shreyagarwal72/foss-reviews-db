@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T09:31:06.624Z",
-  "count": 4246,
+  "updatedAt": "2026-12-24T09:48:24.330Z",
+  "count": 4266,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
       "name": "PipePipe",
-      "summary": "A FLOSS Android app to let you browse YouTube, NicoNico and BiliBili freely.",
+      "summary": "A customizable streaming client for YouTube, BiliBili, NicoNico and more",
       "repo": "InfinityLoop1308/PipePipe"
     },
     {
@@ -721,6 +721,12 @@
       "name": "TaskDav",
       "summary": "Tasks, notes and calendar over CalDAV — or local-only on your phone.",
       "repo": "TechPonzo/TaskDav"
+    },
+    {
+      "pkgId": "app.texto.sms",
+      "name": "Texto",
+      "summary": "SMS and MMS with personal themes, private conversations and spam rules",
+      "repo": "Addymore/Texto"
     },
     {
       "pkgId": "app.tice.TICE.production",
@@ -4395,6 +4401,12 @@
       "repo": "Dee-Hem/Split-Screen"
     },
     {
+      "pkgId": "com.deelabs.untisplus",
+      "name": "UntisPlus",
+      "summary": "An alternative open-source mobile client for the Untis timetable system",
+      "repo": "UntisPlus/UntisPlus-Android"
+    },
+    {
       "pkgId": "com.deepanjanxyz.notepad",
       "name": "Elite Memo Pro",
       "summary": "Write, draw, and keep notes with labels, checklists, and home-screen widgets.",
@@ -4519,6 +4531,12 @@
       "name": "MotionEye Client for Android",
       "summary": "",
       "repo": "developerfromjokela/motioneye-client"
+    },
+    {
+      "pkgId": "com.devparadise.nook",
+      "name": "Nook",
+      "summary": "Private, local-first notes, encrypted on your device. No account. No cloud.",
+      "repo": "prit-007/nook"
     },
     {
       "pkgId": "com.devwithzachary.completelinuxinstaller",
@@ -4715,7 +4733,7 @@
     {
       "pkgId": "com.dozingcatsoftware.cardswithcats",
       "name": "Cards With Cats",
-      "summary": "Play Hearts, Spades, and duplicate bridge with cat opponents and partners",
+      "summary": "Play Hearts, Spades, duplicate bridge, and other games with cat opponents and pa",
       "repo": "dozingcat/CardsWithCats"
     },
     {
@@ -5805,6 +5823,12 @@
       "repo": "GeorgeYT9769/cardabase-app"
     },
     {
+      "pkgId": "com.geotagcamera.geotagginglocationonphoto",
+      "name": "GeoTag Camera",
+      "summary": "Ad-free, open-source GPS camera: stamp location, address and time on photos",
+      "repo": "konkomaji/geotagcamera"
+    },
+    {
       "pkgId": "com.geovnn.vapetools",
       "name": "Vape Tools",
       "summary": "Coil and e-liquid tools.",
@@ -6031,6 +6055,12 @@
       "name": "Soul Searching",
       "summary": "A complete and powerful music player for Android.",
       "repo": "enteraname74/SoulSearching"
+    },
+    {
+      "pkgId": "com.github.eylenburg.simpleymd",
+      "name": "Simple YMD",
+      "summary": "Homescreen widget: label and years, months, days since or until a date",
+      "repo": "eylenburg/simpleymd"
     },
     {
       "pkgId": "com.github.fi3te.notificationcron",
@@ -7059,6 +7089,12 @@
       "repo": "illusionman1212/lyrics-grabbr"
     },
     {
+      "pkgId": "com.imgedt.app",
+      "name": "ImgEdt",
+      "summary": "Photo editor and gallery with full undo history. No ads, no tracking.",
+      "repo": "k1monfared/imgedt"
+    },
+    {
       "pkgId": "com.imi.smartedge.sidebar.panel",
       "name": "Smart Edge: Sidebar & Gestures",
       "summary": "A highly customizable Android side panel inspired by OriginOS.",
@@ -7175,7 +7211,7 @@
     {
       "pkgId": "com.ismartcoding.plain",
       "name": "PlainApp: Phone Web Portal",
-      "summary": "Manage your phone on the web! Access files, contacts, videos, music & more.",
+      "summary": "Manage Android files, photos and more from your browser",
       "repo": "plainhub/plain-app"
     },
     {
@@ -8579,7 +8615,7 @@
     {
       "pkgId": "com.merxury.blocker",
       "name": "Blocker",
-      "summary": "A component controller for Android applications",
+      "summary": "Control Android app components, SDK trackers, and background wakeups.",
       "repo": "lihenggui/blocker"
     },
     {
@@ -8871,6 +8907,12 @@
       "repo": "jlynchsd/FilmFacts"
     },
     {
+      "pkgId": "com.mpx.player",
+      "name": "MPx Player",
+      "summary": "Free, open-source local & network media player for Android, powered by mpv.",
+      "repo": "mohammedbakri123/MPx-player"
+    },
+    {
       "pkgId": "com.mrbimc.selinux",
       "name": "SELinuxModeChanger",
       "summary": "Set SELinux mode on boot",
@@ -8953,6 +8995,12 @@
       "name": "MBCompass",
       "summary": "Compass, GPS tracker & offline maps. No ads, no tracking.",
       "repo": "MubarakNative/MBCompass"
+    },
+    {
+      "pkgId": "com.mudlej.mjgallery",
+      "name": "MJ Gallery",
+      "summary": "A fast, private gallery and editor for your photos and videos",
+      "repo": "mudlej/mj_gallery"
     },
     {
       "pkgId": "com.musheer360.swiftslate",
@@ -11247,6 +11295,12 @@
       "repo": "sidhant947/BubbleShooter"
     },
     {
+      "pkgId": "com.sidhant.chequeen",
+      "name": "Chequeen: Chess Logic Puzzle",
+      "summary": "Chess meets Sudoku & Queens : place one piece per color so none can attack",
+      "repo": "sidhant947/Chequeen"
+    },
+    {
       "pkgId": "com.sidhant.colorbook",
       "name": "Colorbook : Drawing for Kids",
       "summary": "Safe offline doodle and coloring book for toddlers.",
@@ -11269,6 +11323,12 @@
       "name": "Daily Crossword",
       "summary": "Solve classic crossword puzzles anytime! Daily challenges & offline mode",
       "repo": "sidhant947/DailyCrossword"
+    },
+    {
+      "pkgId": "com.sidhant.dailyword",
+      "name": "Daily Word",
+      "summary": "Guess the 5-letter word! Play daily challenges or unlimited offline puzzles",
+      "repo": "sidhant947/DailyWord"
     },
     {
       "pkgId": "com.sidhant.echotiles",
@@ -11359,6 +11419,12 @@
       "name": "Misty Cube: Memory Path Puzzle",
       "summary": "Train your brain! Memorize hidden tiles and guide your cube through the mist.",
       "repo": "sidhant947/MistyCube"
+    },
+    {
+      "pkgId": "com.sidhant.monohop",
+      "name": "Monohop: Calm Slingshot Jump",
+      "summary": "Minimalist 2D slingshot jumping game with calm visuals",
+      "repo": "sidhant947/Monohop"
     },
     {
       "pkgId": "com.sidhant.nonogram",
@@ -11685,6 +11751,12 @@
       "repo": "Guy-Steiff/SponsorCut"
     },
     {
+      "pkgId": "com.squishey.stoolsentry",
+      "name": "Stool Sentry",
+      "summary": "A private bowel log. No account, no ads, and no internet.",
+      "repo": "squishey123/Stool-Sentry"
+    },
+    {
       "pkgId": "com.sshborg",
       "name": "SSHBorg",
       "summary": "SSH & SFTP client for cyborgs and Android. No ads, no tracking, no cloud.",
@@ -11815,6 +11887,12 @@
       "name": "Dawarich (Community)",
       "summary": "Open Source Community Mobile Client for Dawarich By Sunstep",
       "repo": "sunstep/dawarich-community"
+    },
+    {
+      "pkgId": "com.superdavelab.countersink",
+      "name": "Countersink",
+      "summary": "A tally counter that keeps count of anything. No ads, no account, no internet.",
+      "repo": "SuperDaveOrg/Countersink"
     },
     {
       "pkgId": "com.superdavelab.ebb",
@@ -12689,7 +12767,7 @@
     {
       "pkgId": "com.vayunmathur.astronomy",
       "name": "MA Astronomy",
-      "summary": "An AR night sky viewer",
+      "summary": "An AR night sky viewer for planets, stars, and constellations",
       "repo": "vayun-mathur/Modern-Apps"
     },
     {
@@ -12737,7 +12815,7 @@
     {
       "pkgId": "com.vayunmathur.games.chess",
       "name": "MA Chess",
-      "summary": "An open-source chess app.",
+      "summary": "An open-source chess app",
       "repo": "vayun-mathur/Modern-Apps"
     },
     {
@@ -12767,7 +12845,7 @@
     {
       "pkgId": "com.vayunmathur.health",
       "name": "MA Health",
-      "summary": "A health metric management health meant to replace Google Fit",
+      "summary": "A health metric manager meant to replace Google Fit",
       "repo": "vayun-mathur/Modern-Apps"
     },
     {
@@ -12779,7 +12857,7 @@
     {
       "pkgId": "com.vayunmathur.notes",
       "name": "MA Notes",
-      "summary": "A markdown note-taking app",
+      "summary": "A markdown+ note-taking app",
       "repo": "vayun-mathur/Modern-Apps"
     },
     {
@@ -13081,6 +13159,12 @@
       "name": "Webmini",
       "summary": "Privacy-focused Gemini WebView wrapper, built for GMS-free devices.",
       "repo": "MrHuaweiFan/Webmini"
+    },
+    {
+      "pkgId": "com.webuntis.dashboard",
+      "name": "A*Untis",
+      "summary": "WebUntis client for students and parents: timetable, homework, messages",
+      "repo": "Ub1Catcrush/a_untis"
     },
     {
       "pkgId": "com.weenas.castbay",
@@ -13936,8 +14020,8 @@
     },
     {
       "pkgId": "de.doen1el.calibreWebCompanion",
-      "name": "Calibre-Web-Companion",
-      "summary": "Unofficial companion app for calibre web (automated)",
+      "name": "Calibre Web Companion",
+      "summary": "Unofficial app for Calibre-Web, Calibre-Web Automated, calibre and OPDS",
       "repo": "doen1el/calibre-web-companion"
     },
     {
@@ -15714,7 +15798,7 @@
       "pkgId": "dev.tn3w.shelf",
       "name": "Shelf",
       "summary": "Private book app: find, track and read books, fully offline.",
-      "repo": "tn3w/Shelf"
+      "repo": "shelf-books/android"
     },
     {
       "pkgId": "dev.tulis.readbear",
@@ -18431,7 +18515,7 @@
     {
       "pkgId": "io.github.pintofi.beanbook.expert",
       "name": "Beanbook",
-      "summary": "Plain-text accounting for Beancount, on your phone, with no account.",
+      "summary": "Beancount's plain-text double-entry accounting, on your device.",
       "repo": "pintofi/beanbook"
     },
     {
@@ -18820,14 +18904,14 @@
     },
     {
       "pkgId": "io.github.ukpratik.lanternsudoku",
-      "name": "Lantern Sudoku",
-      "summary": "Calm, readable sudoku with hints that teach. No ads, no game over, offline.",
+      "name": "Lantern Sudoku: Learn & Unwind",
+      "summary": "Offline sudoku with hints that teach. Daily puzzle. No ads, no game over.",
       "repo": "ukpratik/lantern-sudoku"
     },
     {
       "pkgId": "io.github.ukpratik.seniorpath",
-      "name": "SeniorPath",
-      "summary": "From mid-level to senior: system design, real outages, AI at work. Offline.",
+      "name": "SeniorPath: System Design",
+      "summary": "System design and senior engineering skills, taught from real outages. Offline.",
       "repo": "ukpratik/seniorengineerpath"
     },
     {
@@ -20967,6 +21051,12 @@
       "repo": "patrickkostjens/Kandroid"
     },
     {
+      "pkgId": "nl.pe1mew.zangbundel.app",
+      "name": "Zangbundel",
+      "summary": "Sing together at the campfire. Lyrics over Bluetooth, no internet needed.",
+      "repo": "pe1mew/Zangbundel"
+    },
+    {
       "pkgId": "nl.privacydragon.bookwyrm",
       "name": "BookWyrm",
       "summary": "A BookWyrm client for Android.",
@@ -20983,6 +21073,12 @@
       "name": "Glider for Hacker News",
       "summary": "Glider is an opinionated Hacker News client. Ad-free, open-source, no-nonsense.",
       "repo": "Mosc/Glider"
+    },
+    {
+      "pkgId": "no.navi.app",
+      "name": "Navi",
+      "summary": "Offline-first navigation with terrain-aware eco routing",
+      "repo": "Supermagnum/Navi"
     },
     {
       "pkgId": "nodo.crogers.exercisereminders",
@@ -22677,6 +22773,12 @@
       "repo": "ianmcxa/ZephyrLogger"
     },
     {
+      "pkgId": "org.mensaplan.app",
+      "name": "Mensaplan",
+      "summary": "Browse meinIBS menus, order meals and manage multiple accounts",
+      "repo": "MadEyez/mensaplan-android"
+    },
+    {
       "pkgId": "org.metabrainz.android",
       "name": "MusicBrainz",
       "summary": "The Official MusicBrainz App",
@@ -22771,6 +22873,12 @@
       "name": "MPD",
       "summary": "A flexible, powerful, server-side application for playing music",
       "repo": "MusicPlayerDaemon/MPD"
+    },
+    {
+      "pkgId": "org.muslimtechnician.muajjin",
+      "name": "Muajjin",
+      "summary": "Open source, privacy-focused, offline-first Salat & Saum times companion.",
+      "repo": "MuslimTechnician/muajjin"
     },
     {
       "pkgId": "org.myfastingapp.app",
@@ -24471,6 +24579,12 @@
       "repo": "EiSiMo/howmany"
     },
     {
+      "pkgId": "run.txtshr.txtshr",
+      "name": "txtshr",
+      "summary": "Encrypt text on your phone and share it as a link only the passphrase can open",
+      "repo": "aren55555/txtshr"
+    },
+    {
       "pkgId": "saschpe.contactevents",
       "name": "Birthday Calendar",
       "summary": "Creates birthday events from all other calendar's data",
@@ -25435,6 +25549,12 @@
       "name": "Werkzeug",
       "summary": "Private tools: deterministic passwords, 2FA codes, calculator and clock.",
       "repo": "waozixyz/werk"
+    },
+    {
+      "pkgId": "xyz.waozi.shovey",
+      "name": "Shovey",
+      "summary": "Push, solve and find a path home in a colorful puzzle adventure",
+      "repo": "waozixyz/shovey"
     },
     {
       "pkgId": "xyz.zedler.patrick.doodle",
