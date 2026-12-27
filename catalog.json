@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T09:22:52.073Z",
-  "count": 4266,
+  "updatedAt": "2026-12-27T09:46:59.617Z",
+  "count": 4280,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -89,7 +89,7 @@
     {
       "pkgId": "adb.captain",
       "name": "ADB Captain",
-      "summary": "Run ADB commands on your phone. No root, no PC — via Shizuku.",
+      "summary": "Run ADB commands on your phone. No root, no PC - via Shizuku.",
       "repo": "eatenlamp/adbcaptain"
     },
     {
@@ -239,7 +239,7 @@
     {
       "pkgId": "app.cleartray",
       "name": "Trayzero: GTD Task Manager",
-      "summary": "GTD inbox and task manager. Capture, clarify and review offline. No account.",
+      "summary": "GTD inbox and weekly review. Work offline and sync tasks without an account.",
       "repo": "roman10/trayzero"
     },
     {
@@ -289,6 +289,12 @@
       "name": "Fluffy",
       "summary": "A TV friendly file manager and archive viewer",
       "repo": "mlm-games/fluffy"
+    },
+    {
+      "pkgId": "app.fourmytravels",
+      "name": "4 My Travels",
+      "summary": "Travel expense tracker: encrypted, offline, no account, no ads",
+      "repo": "4mytravels/4mytravels-app"
     },
     {
       "pkgId": "app.getknit.knit",
@@ -355,6 +361,12 @@
       "name": "Kite",
       "summary": "A fast, native Matrix messenger",
       "repo": "brandonp2412/Kite"
+    },
+    {
+      "pkgId": "app.klipino",
+      "name": "Klipino",
+      "summary": "Offline clipboard history for text and images, with Shizuku for recording",
+      "repo": "saroo98/klipino"
     },
     {
       "pkgId": "app.knotwork.android",
@@ -611,7 +623,7 @@
     {
       "pkgId": "app.simple.felicity",
       "name": "Felicity Music Player (Trial)",
-      "summary": "Lossless FLAC & MP3 audio with Parametric EQ, Milkdrop visuals, and lyrics.",
+      "summary": "USB DAC, Lossless Audio with Parametric EQ, Milkdrop, and Lyrics.",
       "repo": "Hamza417/Felicity"
     },
     {
@@ -697,6 +709,12 @@
       "name": "Status - Chat, Wallet, Browser",
       "summary": "Privacy super app with messenger, crypto wallet, browser, communities & more",
       "repo": "status-im/status-app"
+    },
+    {
+      "pkgId": "app.stringlings.fdroid",
+      "name": "Stringlings",
+      "summary": "Practice help for beginner violin: fingerings, playback, recordings and a tuner",
+      "repo": "jameshowison/violin_practice_companion"
     },
     {
       "pkgId": "app.subster",
@@ -1139,7 +1157,7 @@
     {
       "pkgId": "bombvault.halleluja.design",
       "name": "BombVault",
-      "summary": "Watch and open the BombVault backup servers you run yourself.",
+      "summary": "Backs up your phone, encrypted, to a place you choose. No server needed.",
       "repo": "junkerderprovinz/bombvault"
     },
     {
@@ -1407,6 +1425,12 @@
       "repo": "tcoppex/stochastic-reminder"
     },
     {
+      "pkgId": "cc.poppi.scripta",
+      "name": "Scripta",
+      "summary": "Local-first Markdown notes with optional self-hosted sync",
+      "repo": "rizzonicola/Scripta"
+    },
+    {
       "pkgId": "cc.skysparkle.fogwave",
       "name": "Fogwave",
       "summary": "Lithuanian radio live: ZIP FM, LRT, M-1, Power Hit Radio and more. No account",
@@ -1601,7 +1625,7 @@
     {
       "pkgId": "chat.delta.lite",
       "name": "ArcaneChat Private Messenger",
-      "summary": "Keeping your chats secret • Anonymous, encrypted, decentralized messenger",
+      "summary": "Keeping your chats secret",
       "repo": "ArcaneChat/android"
     },
     {
@@ -1612,8 +1636,8 @@
     },
     {
       "pkgId": "chat.psstpsst.app",
-      "name": "PsstPsst",
-      "summary": "Decentralized, end-to-end encrypted messaging",
+      "name": "PsstPsst: Encrypted Messaging",
+      "summary": "Decentralized messenger with end-to-end encryption.",
       "repo": "codytseng/psstpsst"
     },
     {
@@ -1859,7 +1883,7 @@
     {
       "pkgId": "com.abezb.thirukuraldaily",
       "name": "Thirukkural Daily Widget",
-      "summary": "A beautiful, minimal daily Thirukkural flashcard widget.",
+      "summary": "Daily Thirukkural widget. Offline. Open source. Beautiful.",
       "repo": "Abez-B/thirukkural-daily-widget-"
     },
     {
@@ -2101,6 +2125,12 @@
       "name": "AIPOS Password Manager",
       "summary": "100% offline Android password, passkey, API key & 2FA manager with Autofill.",
       "repo": "gininaba/AIPOSPasswordManager"
+    },
+    {
+      "pkgId": "com.aipos.chargewatt",
+      "name": "ChargeWatt",
+      "summary": "Real-time charging wattage meter, session logger, and charger comparator",
+      "repo": "gininaba/ChargeWatt"
     },
     {
       "pkgId": "com.aisleron",
@@ -3065,7 +3095,7 @@
     {
       "pkgId": "com.ausha.receiver",
       "name": "Ausha",
-      "summary": "Listen to your computer's audio on your phone over Wi-Fi",
+      "summary": "Phone as headset for Linux: two-way audio over Wi-Fi",
       "repo": "aaxis-em/ausha"
     },
     {
@@ -3221,7 +3251,7 @@
     {
       "pkgId": "com.beemasfincon.cyclicalarms",
       "name": "Cyclic Alarms",
-      "summary": "Alarm app for shift schedules — repeats every N days, not just weekly",
+      "summary": "Cyclic & shift alarms with groups, skip dates, timers, stopwatch & reminders.",
       "repo": "pramodbeema/cyclic-alarms"
     },
     {
@@ -4479,12 +4509,6 @@
       "repo": "DesarrolloAntonio/Shiori-Android-Client"
     },
     {
-      "pkgId": "com.designlife.justdo",
-      "name": "Setwork",
-      "summary": "AI-powered notes, smart task scheduling, and learning cards in one place",
-      "repo": "itsfaraz/Setwork"
-    },
-    {
       "pkgId": "com.dessalines.habitmaker",
       "name": "Habit-Maker",
       "summary": "A reward-based habit tracker for android.",
@@ -5307,6 +5331,12 @@
       "repo": "fearmikey/Vectura-Garage"
     },
     {
+      "pkgId": "com.feathertranskript.app",
+      "name": "FeatherTranskript",
+      "summary": "Private on-device audio transcription with Whisper",
+      "repo": "Wennington123/FeatherTranskript"
+    },
+    {
       "pkgId": "com.feels.feelingsApp.feels_app",
       "name": "FeelsApp",
       "summary": "App for writing notes and associating them with emotions.",
@@ -5443,6 +5473,12 @@
       "name": "DragTree",
       "summary": "NHRA Pro Tree reaction game — sensor launch, 2 Player, fully offline",
       "repo": "flyboy-byte/drag-tree"
+    },
+    {
+      "pkgId": "com.flyboybyte.focusfence",
+      "name": "Focus Fence",
+      "summary": "Block porn. Stay accountable. Filter, on-device checks, trusted partners.",
+      "repo": "flyboy-byte/focusfence"
     },
     {
       "pkgId": "com.fm619.paperphonelite",
@@ -7175,7 +7211,7 @@
     {
       "pkgId": "com.inspiredandroid.linuxcommandbibliotheca",
       "name": "Linux Command Library",
-      "summary": "9408 manual pages, 30 basic categories and a bunch of general terminal tips.",
+      "summary": "9608 manual pages, 30 basic categories and a bunch of general terminal tips.",
       "repo": "SimonSchubert/LinuxCommandLibrary"
     },
     {
@@ -8241,6 +8277,12 @@
       "repo": "LukeNeedham/VideoDiary"
     },
     {
+      "pkgId": "com.lukestudio.fileencryptor2",
+      "name": "S File Encryptor",
+      "summary": "Encrypt and decrypt files locally with a password",
+      "repo": "LukeSsnake/S-File-Encryptor"
+    },
+    {
       "pkgId": "com.luminaapps.cairn",
       "name": "Cairn: Health Aggregator",
       "summary": "Aggregate your health data into open files in your own Nextcloud",
@@ -8285,7 +8327,7 @@
     {
       "pkgId": "com.mablanco.pricegrab",
       "name": "PriceGrab",
-      "summary": "Compare two supermarket prices and find the cheaper one per unit.",
+      "summary": "Compare up to six supermarket offers and find the cheapest one per unit.",
       "repo": "mablanco/pricegrab"
     },
     {
@@ -9605,7 +9647,7 @@
     {
       "pkgId": "com.omelan.cofi",
       "name": "Cofi - Brew Timer",
-      "summary": "Open-source coffee timer. Easy-to-use interface. Perfect cup every time!",
+      "summary": "Open-source coffee timer. Built to make your mornings easier!",
       "repo": "rozPierog/Cofi"
     },
     {
@@ -10665,6 +10707,12 @@
       "repo": "Tobertet/ToberQuizz"
     },
     {
+      "pkgId": "com.robertplant.scottishtides",
+      "name": "Scottish Tides",
+      "summary": "Offline tide predictions for Scottish ports",
+      "repo": "RobertPlant/scottish-tides"
+    },
+    {
       "pkgId": "com.robinroy.martial_body",
       "name": "Martial Body",
       "summary": "Offline 24-week MMA preparation trainer. No ads, no tracking, no cloud.",
@@ -10751,7 +10799,7 @@
     {
       "pkgId": "com.rowtine.app",
       "name": "Rowtine",
-      "summary": "Knitting and crochet app: patterns, stash, counters. Offline and free.",
+      "summary": "Patterns, yarn, counters. Offline, no account",
       "repo": "alxia0/rowtine"
     },
     {
@@ -11003,7 +11051,7 @@
     {
       "pkgId": "com.scariflabs.horus",
       "name": "Horus",
-      "summary": "Run Claude Code, Codex, and OpenCode in a real Linux terminal on your phone",
+      "summary": "A pocket Linux desktop for Claude Code, Codex, and OpenCode",
       "repo": "scarif-labs/horus"
     },
     {
@@ -11095,6 +11143,12 @@
       "name": "KeyStoreViewer: App Signatures",
       "summary": "Inspect app and APK signing certificates, fingerprints, and public keys.",
       "repo": "qdsfdhvh/KeyStoreViewer"
+    },
+    {
+      "pkgId": "com.sepidehmiller.drivetime",
+      "name": "DriveTime - Driving Log for young drivers",
+      "summary": "Keep a log of driving excursions to acquire the hours needed for your license.",
+      "repo": "baghaii/DriveTime"
     },
     {
       "pkgId": "com.series.anlight",
@@ -11287,6 +11341,12 @@
       "name": "Block Sort - Reassemble Grid",
       "summary": "Break down, fit back, and solve relaxing n x n square grid puzzles!",
       "repo": "sidhant947/BlockSort"
+    },
+    {
+      "pkgId": "com.sidhant.brixy",
+      "name": "Brixy: Block Jam Puzzle",
+      "summary": "Slide, match, and clear colorful blocks in this relaxing puzzle!",
+      "repo": "sidhant947/Brixy"
     },
     {
       "pkgId": "com.sidhant.bubbleshooter",
@@ -11908,7 +11968,7 @@
     },
     {
       "pkgId": "com.supernova.launcher",
-      "name": "Supernova Launcher",
+      "name": "Super Launcher",
       "summary": "A deeply customizable home screen with gestures, folders, widgets and a feed.",
       "repo": "tanujnotes/Supernova"
     },
@@ -11963,7 +12023,7 @@
     {
       "pkgId": "com.synsound.app",
       "name": "SynSound",
-      "summary": "Android WebView client for SynSound's hosted acoustic-analysis service",
+      "summary": "Record, monitor, analyze and enhance audio with advanced sound tools.",
       "repo": "Neurosyn-Dev/SYNSOUND"
     },
     {
@@ -13918,8 +13978,8 @@
     },
     {
       "pkgId": "de.circle_dev.flux_news",
-      "name": "Flux News",
-      "summary": "Newsreader for miniflux backend",
+      "name": "FluxNews",
+      "summary": "Privacy-first news reader and podcast player for Miniflux",
       "repo": "KevinCFechtel/FluxNews"
     },
     {
@@ -14165,7 +14225,7 @@
     {
       "pkgId": "de.hohnepeople.keepadb",
       "name": "KeepADB",
-      "summary": "Keep Wifi-ADB active and toggle it from a tile or widget",
+      "summary": "Toggle Wifi-ADB from a tile or widget and keep it on across restarts",
       "repo": "m00sfett/KeepADB"
     },
     {
@@ -14889,6 +14949,12 @@
       "repo": "TheMorpheus407/morphcook-refined"
     },
     {
+      "pkgId": "de.thenfold.android",
+      "name": "Thenfold",
+      "summary": "Offline journal with photos, version history and reflections",
+      "repo": "Mcpasi/Thenfold"
+    },
+    {
       "pkgId": "de.thewolfwalkexperience.software.patchpilot",
       "name": "Patch Pilot",
       "summary": "Manage presets on your hardware synth over USB, straight from your phone",
@@ -15125,7 +15191,7 @@
     {
       "pkgId": "dev.barakah.app",
       "name": "Barakah",
-      "summary": "Prayer times, Qibla, Quran, duas, Hijri calendar - offline",
+      "summary": "Prayer times, Qibla, Quran, duas and more - offline",
       "repo": "ismo-lab/barakah"
     },
     {
@@ -15229,6 +15295,12 @@
       "name": "DAVY - Daika Anime Viewer because YOLO",
       "summary": "Open-source anime client for phones, Android TV & Google TV",
       "repo": "AsfhtgkDavid/davy"
+    },
+    {
+      "pkgId": "dev.daniel.jigsaw",
+      "name": "Album Jigsaw Puzzle",
+      "summary": "Jigsaw puzzles from your own photos, on your phone or on Immich",
+      "repo": "daniel-freiermuth/photo-jigsaw-puzzle"
     },
     {
       "pkgId": "dev.danjackson.noisecancel",
@@ -15769,6 +15841,12 @@
       "name": "StudyBible",
       "summary": "Bible study with cross-references and Strong's — fully offline",
       "repo": "20genesis14-sys/StudyBible"
+    },
+    {
+      "pkgId": "dev.sumanth.spd",
+      "name": "Spotify Playlist Downloader",
+      "summary": "Download Spotify playlists and save tagged audio tracks locally.",
+      "repo": "supersu-man/spotify-playlist-downloader"
     },
     {
       "pkgId": "dev.tagmacro",
@@ -17633,7 +17711,7 @@
     {
       "pkgId": "io.github.chronosauros.contour",
       "name": "Contour",
-      "summary": "The easiest way to manage your dongle. Pick a profile, hold to send. Done.",
+      "summary": "Parametric EQ for your USB DAC. Pick a profile, hold to send.",
       "repo": "Chronosauros/contour"
     },
     {
@@ -17873,7 +17951,7 @@
     {
       "pkgId": "io.github.ewoc2026.visualroutines",
       "name": "Visual Routines",
-      "summary": "Create and follow calm visual routines one step at a time",
+      "summary": "Follow everyday routines one step at a time and pick up where you left off",
       "repo": "oikumene-works/visual-routines"
     },
     {
@@ -18283,6 +18361,12 @@
       "name": "Juvavum",
       "summary": "Domino Juvavum and Cram are board games which can be played against the computer",
       "repo": "martinschneider/juvavum-android"
+    },
+    {
+      "pkgId": "io.github.marvinbaudach.reprise",
+      "name": "Reprise",
+      "summary": "Play and browse your own music library. No ads, no tracking, no account.",
+      "repo": "marvinbaudach/reprise"
     },
     {
       "pkgId": "io.github.melastore.shelf",
@@ -20279,7 +20363,7 @@
     {
       "pkgId": "net.bible.android.activity",
       "name": "AndBible: Bible Study",
-      "summary": "Powerful Bible study toolkit: commentaries, bookmarks, notes, AI tools",
+      "summary": "Offline Bible study: parallel Bibles, Strong's, commentaries, notes and sync",
       "repo": "AndBible/and-bible"
     },
     {
@@ -21795,12 +21879,6 @@
       "repo": "ruslin-note/ruslin-android"
     },
     {
-      "pkgId": "org.difft.temptalk",
-      "name": "Quicall",
-      "summary": "Secure messaging with chat, voice and video calls.",
-      "repo": "TempTalkOrg/TempTalk-Android"
-    },
-    {
       "pkgId": "org.disrupted.rumble",
       "name": "Rumble",
       "summary": "Off-the-grid micro-blogging application for communities",
@@ -22114,7 +22192,7 @@
     },
     {
       "pkgId": "org.fossify.documents",
-      "name": "Fossify Documents Beta",
+      "name": "Fossify Documents",
       "summary": "Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline.",
       "repo": "FossifyOrg/Documents"
     },
@@ -22774,8 +22852,8 @@
     },
     {
       "pkgId": "org.mensaplan.app",
-      "name": "Mensaplan",
-      "summary": "Browse meinIBS menus, order meals and manage multiple accounts",
+      "name": "Mahlzeit",
+      "summary": "Browse meinIBS menus and set permissions for children across multiple accounts",
       "repo": "MadEyez/mensaplan-android"
     },
     {
@@ -24351,6 +24429,12 @@
       "repo": "moritz-weber/mucke"
     },
     {
+      "pkgId": "rocks.pkb.plektra",
+      "name": "Plektra",
+      "summary": "Open-source Android keyboard for devices with physical keys.",
+      "repo": "pkb-rocks/plektra"
+    },
+    {
       "pkgId": "rocks.poopjournal.flashy",
       "name": "Flashy",
       "summary": "Simple and Privacy-Friendly Flashlight App",
@@ -25409,7 +25493,7 @@
     {
       "pkgId": "webtor.app",
       "name": "Torrent Player",
-      "summary": "Stream and download torrents directly on Android with external media players.",
+      "summary": "Stream and download torrents. Watch while it downloads. No tracking.",
       "repo": "karmugilen/torrent-player"
     },
     {
