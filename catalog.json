@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:47:46.401Z",
-  "count": 4280,
+  "updatedAt": "2026-12-29T10:23:38.997Z",
+  "count": 4314,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -195,6 +195,12 @@
       "repo": "UXAVIA/bag"
     },
     {
+      "pkgId": "app.bramble.mobile",
+      "name": "Bramble: Password Manager",
+      "summary": "Private, local-first vault",
+      "repo": "bramble-sh/bramble"
+    },
+    {
       "pkgId": "app.brix",
       "name": "Brix",
       "summary": "Free and open IRL streaming from your phone, on the move",
@@ -387,6 +393,12 @@
       "repo": "GnosiWorks/Kryfo"
     },
     {
+      "pkgId": "app.ledgedroid",
+      "name": "Ledgedroid",
+      "summary": "Read and edit hledger journals, fully offline",
+      "repo": "hnvy/ledgedroid"
+    },
+    {
       "pkgId": "app.linkclear",
       "name": "Link Clear",
       "summary": "Strip tracking parameters from links. Offline, private, no permissions.",
@@ -561,9 +573,15 @@
       "repo": "pass-with-high-score/blockads-android"
     },
     {
+      "pkgId": "app.pwhs.universalantisplit",
+      "name": "Universal Anti-Split",
+      "summary": "Merge Split APKs (XAPK, APKS, APKM) into standalone APKs",
+      "repo": "pass-with-high-score/universal-antisplit"
+    },
+    {
       "pkgId": "app.pwhs.universalinstaller",
       "name": "Universal Installer",
-      "summary": "APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku.",
+      "summary": "Ad-free APK, XAPK & split APK installer, extractor & analyzer. OBB, Shizuku, TV",
       "repo": "pass-with-high-score/universal-installer"
     },
     {
@@ -699,6 +717,12 @@
       "repo": "CodeMarbles/SoundTree"
     },
     {
+      "pkgId": "app.splitaudio",
+      "name": "SplitAudio",
+      "summary": "Keep music on Bluetooth and send every other app to the phone speaker (Shizuku)",
+      "repo": "monarchsofchaos004-gif/splitaudio"
+    },
+    {
       "pkgId": "app.starpath",
       "name": "StarPath",
       "summary": "Live Google Maps turns for Amazfit watches and Zepp devices.",
@@ -751,6 +775,12 @@
       "name": "TICE – Secure GPS Location Sharing with Friends",
       "summary": "Meet up and locate your friends, family and colleagues on a map",
       "repo": "TICESoftware/tice-android"
+    },
+    {
+      "pkgId": "app.tithi.pro",
+      "name": "Tithi",
+      "summary": "Hindu Panchang with tithi timings, festivals, moon phases and eclipses",
+      "repo": "1arunjyoti/Tithi-App"
     },
     {
       "pkgId": "app.traced_it",
@@ -3501,6 +3531,12 @@
       "repo": "7FM/bodycheck"
     },
     {
+      "pkgId": "com.bodysignal.app",
+      "name": "Body Signal",
+      "summary": "Private encrypted symptom, pain & medication vault (100% offline)",
+      "repo": "vividori55790/Body_Signal"
+    },
+    {
       "pkgId": "com.boldwallet",
       "name": "Bold Bitcoin Wallet",
       "summary": "Seedless, secure Bitcoin wallet using Threshold Signatures. ",
@@ -3593,7 +3629,7 @@
     {
       "pkgId": "com.bringyour.network",
       "name": "URnetwork",
-      "summary": "The Privacy Network: whole-internet encryption, powered by people",
+      "summary": "Privacy rebuilt: whole-internet encryption, powered by people",
       "repo": "urnetwork/android"
     },
     {
@@ -3801,6 +3837,12 @@
       "repo": "celzero/rethink-app"
     },
     {
+      "pkgId": "com.cemcakmak.hydrotracker",
+      "name": "HydroTracker",
+      "summary": "Modern, privacy-first water intake tracker with smart goals and widgets",
+      "repo": "Econ01/HydroTracker"
+    },
+    {
       "pkgId": "com.certified.audionote",
       "name": "Audio Notes",
       "summary": "take audio notes (recordings)",
@@ -3893,7 +3935,7 @@
     {
       "pkgId": "com.chmouel.liseur",
       "name": "Liseur",
-      "summary": "A modern, open-source EPUB reader with powerful reading features.",
+      "summary": "Read EPUBs, play audiobooks offline and follow the highlighted text",
       "repo": "chmouel/liseur"
     },
     {
@@ -4507,6 +4549,12 @@
       "name": "Shiori",
       "summary": "Requires your own Shiori server. Save links from any app and read offline.",
       "repo": "DesarrolloAntonio/Shiori-Android-Client"
+    },
+    {
+      "pkgId": "com.designlife.setwork",
+      "name": "Setwork",
+      "summary": "AI-powered notes, smart task scheduling, and learning cards in one place",
+      "repo": "Orange-Bytes-Lab/Setwork"
     },
     {
       "pkgId": "com.dessalines.habitmaker",
@@ -5323,6 +5371,12 @@
       "name": "Fauxx - Privacy Through Deception",
       "summary": "Poison data collection profiles by generating decoy signals.",
       "repo": "digital-grease/fauxx"
+    },
+    {
+      "pkgId": "com.fearmikey.camera",
+      "name": "Aspicio Camera",
+      "summary": "Open-source camera with night, HDR, portrait, panorama and manual modes",
+      "repo": "fearmikey/Aspicio-Camera"
     },
     {
       "pkgId": "com.fearmikey.garage",
@@ -6875,7 +6929,7 @@
     {
       "pkgId": "com.hazel.android",
       "name": "Hazel",
-      "summary": "Save stories, highlights, multi posts, video, audio and images from 1500+ sites.",
+      "summary": "Save stories, highlights, multi posts, video, audio and images from 1700+ sites.",
       "repo": "SibtainOcn/Hazel"
     },
     {
@@ -7971,6 +8025,12 @@
       "repo": "lcdcode/mood-cairns"
     },
     {
+      "pkgId": "com.lcdcode.shardquorum",
+      "name": "ShardQuorum",
+      "summary": "Offline Shamir secret sharing: split a secret into shards, rebuild from a quorum",
+      "repo": "lcdcode/shard-quorum"
+    },
+    {
       "pkgId": "com.leadaxe.lxbox",
       "name": "L×Box: VPN & Proxy Client",
       "summary": "VPN client: 12+ protocols, subscriptions, app routing, balancing, traffic stats",
@@ -8699,7 +8759,7 @@
     {
       "pkgId": "com.meteocool",
       "name": "Meteocool - Rain radar",
-      "summary": "Live rain radar with a 45-minute nowcast. Open core, no ads",
+      "summary": "Live rain radar with a 2-hour nowcast. Open core, no ads",
       "repo": "meteocool/android"
     },
     {
@@ -10251,6 +10311,12 @@
       "repo": "princesanjivy/tic-tac-toe"
     },
     {
+      "pkgId": "com.princeyadav.grayout",
+      "name": "Grayout",
+      "summary": "Enforce grayscale mode on your phone to reduce screen time",
+      "repo": "Princeyadav05/Grayout"
+    },
+    {
       "pkgId": "com.prismgallery.app",
       "name": "Prism Gallery",
       "summary": "A private, offline photo gallery with four beautiful, animated design styles",
@@ -10637,7 +10703,7 @@
     {
       "pkgId": "com.retekey",
       "name": "ReteKey",
-      "summary": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 749 KB, one permission.",
+      "summary": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 760 KB, one permission.",
       "repo": "rubidus-api/retekey_apk"
     },
     {
@@ -10661,7 +10727,7 @@
     {
       "pkgId": "com.rinwave.sakuro",
       "name": "Sakuro",
-      "summary": "Local video player with real-time, configurable upscaling",
+      "summary": "Local and network video player with real-time, configurable upscaling",
       "repo": "LinDevHard/sakuro"
     },
     {
@@ -11739,6 +11805,12 @@
       "repo": "jerryhcooke/smouldering_durtles"
     },
     {
+      "pkgId": "com.snooptiger9.bkey",
+      "name": "bkey",
+      "summary": "Fast swipe-gesture keyboard, made for your language",
+      "repo": "snooptiger9/bkey-keyboard"
+    },
+    {
       "pkgId": "com.socks5",
       "name": "Socks5 Proxy",
       "summary": "Socks5 client based on VPN",
@@ -12667,6 +12739,12 @@
       "name": "Twig",
       "summary": "Dual-pane file manager: archives, SFTP, SMB, WebDAV, S3, restic, Jellyfin",
       "repo": "dev2ex/twig"
+    },
+    {
+      "pkgId": "com.twkevinzhang.smsforwarder",
+      "name": "SMS Forwarder",
+      "summary": "Forward incoming SMS using a SIM and destination you choose",
+      "repo": "twkevinzhang/sms-forwarder"
     },
     {
       "pkgId": "com.typeassist.app",
@@ -14295,6 +14373,12 @@
       "repo": "jklmnn/ParkenDD"
     },
     {
+      "pkgId": "de.joeld.partyspiele",
+      "name": "Partyspiele",
+      "summary": "Eight party games for one phone, passed around the room. Fully offline.",
+      "repo": "JoelDankert/Partyspiele-for-Android"
+    },
+    {
       "pkgId": "de.jonasbernard.tudarmstadtmoodlewrapper",
       "name": "TU Darmstadt Moodle Wrapper",
       "summary": "Open Moodle links of the TU Darmstadt in the official Moodle app",
@@ -14323,6 +14407,12 @@
       "name": "Camera Folder",
       "summary": "Allows all jpg apps to take a photo from the camera and process it.",
       "repo": "k3b/CameraFolder"
+    },
+    {
+      "pkgId": "de.k3b.android.csvviewer",
+      "name": "CsvViewer",
+      "summary": "Android App to show/sort/find csv database content in a table view.",
+      "repo": "k3b/CsvViewer"
     },
     {
       "pkgId": "de.k3b.android.geo2articlesmap",
@@ -14921,7 +15011,7 @@
     {
       "pkgId": "de.taymaerz.cubit",
       "name": "Cubit",
-      "summary": "A hard puzzle cube of winding arrows. Free the pink one.",
+      "summary": "Arrow escape puzzle on a 3D cube. Free the pink arrow. No ads, ever.",
       "repo": "taynotfound/cubit"
     },
     {
@@ -15287,7 +15377,7 @@
     {
       "pkgId": "dev.cosmoslab.boxbreathing",
       "name": "Box Breathing",
-      "summary": "Lightweight 50 KB box breathing timer that ticks the seconds out loud",
+      "summary": "Lightweight 60 KB box breathing timer that ticks the seconds out loud",
       "repo": "cosmoslab58/box-breathing"
     },
     {
@@ -15335,7 +15425,7 @@
     {
       "pkgId": "dev.davidv.translator",
       "name": "Offline Translator",
-      "summary": "On-device translation of text, images and pdf/odt files, with TTS",
+      "summary": "On-device translation of text, images, documents and voice",
       "repo": "DavidVentura/offline-translator"
     },
     {
@@ -16113,6 +16203,12 @@
       "repo": "berdosi/HeartBeat"
     },
     {
+      "pkgId": "eu.darken.butler",
+      "name": "Butler - File Explorer",
+      "summary": "Tabs for files. A fast multi-pane file manager for power users. No ads.",
+      "repo": "d4rken-org/butler"
+    },
+    {
       "pkgId": "eu.darken.capod",
       "name": "CAPod - Companion for AirPods",
       "summary": "CAPod is a companion app for AirPods on Android.",
@@ -16617,6 +16713,12 @@
       "repo": "X-Ryl669/BwareArea"
     },
     {
+      "pkgId": "fr.cooplib.util",
+      "name": "Violentomètre: violence, help",
+      "summary": "Relationships, work, family and beyond: recognise violence, find help (French)",
+      "repo": "Cooplib/violentometres-app"
+    },
+    {
       "pkgId": "fr.corenting.convertisseureurofranc",
       "name": "Inflation Calculator",
       "summary": "Inflation calculator for various countries",
@@ -16699,6 +16801,12 @@
       "name": "Cartes IGN",
       "summary": "Discover France another way and witness the land's evolution",
       "repo": "IGNF/cartes-ign-app"
+    },
+    {
+      "pkgId": "fr.lulu.unison",
+      "name": "Unison",
+      "summary": "Music player for YouTube Music: listen in sync with your friends",
+      "repo": "LuckyTheCookie/unison"
     },
     {
       "pkgId": "fr.luteal.app",
@@ -17655,6 +17763,12 @@
       "repo": "bommbomm34/latindefense"
     },
     {
+      "pkgId": "io.github.bonfiglioalessio.openlauncher",
+      "name": "OpenLauncher",
+      "summary": "Minimalist Android launcher with wave A-Z rail, fuzzy search & media dock",
+      "repo": "bonfiglioalessio/openLauncher"
+    },
+    {
       "pkgId": "io.github.bropines.tailscaled",
       "name": "TailSocks",
       "summary": "Unofficial Tailscale client: local SOCKS5/HTTP proxy, optional VPN, root mode",
@@ -18099,6 +18213,12 @@
       "repo": "hufrea/keysh"
     },
     {
+      "pkgId": "io.github.iamandelib.cyberjuke",
+      "name": "CyberJuke",
+      "summary": "Music picked by people, not algorithms: the Cyberspace Jukebox for Android",
+      "repo": "IamAndelib/CyberJuke"
+    },
+    {
       "pkgId": "io.github.installalogs",
       "name": "Installalogs",
       "summary": "Installation logs: Log application installations and updates",
@@ -18427,6 +18547,12 @@
       "name": "Musicore",
       "summary": "A simple musicxml viewer",
       "repo": "mlm-games/musicore-libre"
+    },
+    {
+      "pkgId": "io.github.mohamedref.pdfcraft",
+      "name": "PdfCraft X",
+      "summary": "Read, write with pens, comment, fill, sign, edit and scan PDFs on the device",
+      "repo": "MohamedRef/pdfcraft-android"
     },
     {
       "pkgId": "io.github.monsiu.custom_rr",
@@ -18769,6 +18895,12 @@
       "name": "SaveAsTxt",
       "summary": "Very small tool to save as txt from share menu of other applications",
       "repo": "seoulcodingcafe/SaveAsTxt"
+    },
+    {
+      "pkgId": "io.github.schmidt1024.mahjongpur",
+      "name": "Mahjong Pur",
+      "summary": "Mahjong solitaire with hard, always solvable puzzles",
+      "repo": "schmidt1024/mahjong-pur"
     },
     {
       "pkgId": "io.github.scovillo.playondlna",
@@ -19225,6 +19357,12 @@
       "name": "Read Me Offline",
       "summary": "Share an article or text, trim it, and hear it read aloud on-device",
       "repo": "JoshShearer/Read-Me"
+    },
+    {
+      "pkgId": "io.luftaquila.hometty",
+      "name": "hometty - CLI Shell Launcher",
+      "summary": "A launcher where your home screen is a shell. No ads. Every feature is free.",
+      "repo": "luftaquila/hometty"
     },
     {
       "pkgId": "io.mainframe.hacs",
@@ -19695,6 +19833,12 @@
       "repo": "tknv/Oyatsu"
     },
     {
+      "pkgId": "li.mercury.adblocker",
+      "name": "ADBlocker",
+      "summary": "Blocks ads and trackers in apps with browser filter lists, with or without root",
+      "repo": "lihenggui/ADBlocker"
+    },
+    {
       "pkgId": "life.andre.message487",
       "name": "Message487",
       "summary": "Forward Android notifications, images and SMS to n8n or your webhook",
@@ -19735,6 +19879,12 @@
       "name": "News Reader",
       "summary": "Minimalistic yet powerful news reader with text to speech capability",
       "repo": "javalc6/rssreader"
+    },
+    {
+      "pkgId": "lt.oranges.orangtask",
+      "name": "OrangTask",
+      "summary": "Tasks, lists and exact reminders, synced with an OrangTask server",
+      "repo": "Orang-Studio/OrangTask"
     },
     {
       "pkgId": "lu.fisch.canze",
@@ -21057,6 +21207,12 @@
       "repo": "Pixwell85/YumiCoRadio-Android"
     },
     {
+      "pkgId": "net.zathu.majestictab",
+      "name": "MajesticTab",
+      "summary": "Mute the guitar on the recording and play it yourself, from any tab",
+      "repo": "cgarst/MajesticTab"
+    },
+    {
       "pkgId": "neth.iecal.curbox",
       "name": "App Blocker: Curbox Detox",
       "summary": "Block apps, websites, reels and shorts. Screen time tracker and focus mode",
@@ -21271,6 +21427,12 @@
       "name": "OPMT",
       "summary": "A Strategy Board Game.",
       "repo": "20Nick/OPMT"
+    },
+    {
+      "pkgId": "one.whatcoloristhis.offline",
+      "name": "What Color Is This?",
+      "summary": "Name colors with your camera and try a 14-plate color vision screening offline",
+      "repo": "lukeslp/whatcolor-android"
     },
     {
       "pkgId": "ooo.akito.webmon",
@@ -23367,6 +23529,12 @@
       "repo": "satdump/satdump"
     },
     {
+      "pkgId": "org.schabi.bettertype",
+      "name": "Better Type",
+      "summary": "Offline grammar and spell checker for every app, powered by LanguageTool",
+      "repo": "theScrabi/BetterType"
+    },
+    {
       "pkgId": "org.schabi.newpipe",
       "name": "NewPipe",
       "summary": "Lightweight YouTube frontend",
@@ -23907,6 +24075,12 @@
       "repo": "TechHQUSA/underfoot"
     },
     {
+      "pkgId": "org.vahak.syncme",
+      "name": "SyncMe - WebDAV Cloud Sync",
+      "summary": "Sync your local data to cloud with offline encryption.",
+      "repo": "Dozzeyy/SyncMe"
+    },
+    {
       "pkgId": "org.veilproject.wallet",
       "name": "Veil - Privacy focused wallet",
       "summary": "Privacy focused VEIL coin crypto wallet",
@@ -24079,6 +24253,12 @@
       "name": "Bubble",
       "summary": "Spirit level and ruler",
       "repo": "woheller69/level"
+    },
+    {
+      "pkgId": "org.woheller69.medassist",
+      "name": "medAssist",
+      "summary": "medAssist: Offline Medical Assistant based on MedGemma",
+      "repo": "woheller69/medAssist"
     },
     {
       "pkgId": "org.woheller69.omweather",
@@ -24573,6 +24753,12 @@
       "repo": "iska9der/flabr"
     },
     {
+      "pkgId": "ru.lavafrai.maiapp",
+      "name": "MAI App",
+      "summary": "Information and schedule for MAI students and faculty.",
+      "repo": "lavafrai/maiapp"
+    },
+    {
       "pkgId": "ru.lksh.beret",
       "name": "The Hat",
       "summary": "An app to play the Hat game (aka Alias) in Russian",
@@ -24659,7 +24845,7 @@
     {
       "pkgId": "run.moritz.howmany",
       "name": "how many? - Count from Photo",
-      "summary": "Count Objects in Photos",
+      "summary": "Count pills, pipes, people and more in a photo. Offline, free, open source.",
       "repo": "EiSiMo/howmany"
     },
     {
@@ -24777,6 +24963,12 @@
       "repo": "132ikl/liteshort-android"
     },
     {
+      "pkgId": "sh.paseo",
+      "name": "Paseo",
+      "summary": "Monitor and control your local AI coding agents from anywhere",
+      "repo": "getpaseo/paseo"
+    },
+    {
       "pkgId": "sh.unlimi.x2vx",
       "name": "x2vx: Social media link converter",
       "summary": "Convert X, TikTok, Bluesky and Reddit links to embed-friendly ones and copy",
@@ -24871,6 +25063,12 @@
       "name": "Warpinator for Android (unofficial)",
       "summary": "Share files across local network",
       "repo": "slowscript/warpinator-android"
+    },
+    {
+      "pkgId": "social.aloha.android",
+      "name": "Aloha Social",
+      "summary": "Aloha Social: posts, photos, video and shorts from you and the whole fediverse",
+      "repo": "AlohaSocial/Android"
     },
     {
       "pkgId": "software.mdev.bookstracker",
@@ -24997,6 +25195,12 @@
       "name": "SMS Matrix 2",
       "summary": "Bridge SMS, MMS, and call notifications to Matrix rooms.",
       "repo": "ma5ter/smsmatrix2"
+    },
+    {
+      "pkgId": "su.myt.home",
+      "name": "Home",
+      "summary": "Minimalist launcher with app groups, fuzzy search, and work profile support.",
+      "repo": "mytecor/launcher"
     },
     {
       "pkgId": "su.xash.husky",
