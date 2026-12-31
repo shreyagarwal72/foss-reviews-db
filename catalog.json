@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T10:15:03.029Z",
-  "count": 4314,
+  "updatedAt": "2026-12-31T10:08:17.962Z",
+  "count": 4359,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -127,6 +127,12 @@
       "name": "Share Paste O2",
       "summary": "Share pastes privately, with end to end encryption.",
       "repo": "nain-F49FF806/sharepaste.oo"
+    },
+    {
+      "pkgId": "am.norayr.chromatika",
+      "name": "Chromatika",
+      "summary": "Apply film-inspired colour profiles to photos offline",
+      "repo": "chromatika/chromatika"
     },
     {
       "pkgId": "amirz.dngprocessor",
@@ -387,6 +393,12 @@
       "repo": "kotowski-app/keepsimalive"
     },
     {
+      "pkgId": "app.kotowski.sms2email.vanilla",
+      "name": "SMS to Email",
+      "summary": "SMS to email via your own SMTP — no cloud, no tracking, no backend",
+      "repo": "kotowski-app/sms2email"
+    },
+    {
       "pkgId": "app.kryfo",
       "name": "Kryfo",
       "summary": "Private messages over Tor. No phone number, no account, no metadata trail.",
@@ -537,6 +549,12 @@
       "repo": "tetogon/Palimpsest"
     },
     {
+      "pkgId": "app.parley",
+      "name": "Parley",
+      "summary": "Read, search and keep your recorded calls, transcribed on the phone",
+      "repo": "eliau2005/parley"
+    },
+    {
       "pkgId": "app.passwordstore.agrahn",
       "name": "Password Store",
       "summary": "Manage your passwords & passkeys",
@@ -575,7 +593,7 @@
     {
       "pkgId": "app.pwhs.universalantisplit",
       "name": "Universal Anti-Split",
-      "summary": "Merge Split APKs (XAPK, APKS, APKM) into standalone APKs",
+      "summary": "Merge Split APKs (XAPK, APKS, APKM, AAB) into standalone APKs",
       "repo": "pass-with-high-score/universal-antisplit"
     },
     {
@@ -1048,7 +1066,7 @@
     },
     {
       "pkgId": "barilyuk.batterytemperature",
-      "name": "BatteryTemperatureDisplay",
+      "name": "Battempa",
       "summary": "Temperature monitor and logging to prevent overheating, damage, and safety risks",
       "repo": "Eb43/batterytemperature"
     },
@@ -3807,6 +3825,18 @@
       "repo": "rustdesk/rustdesk"
     },
     {
+      "pkgId": "com.cashpilot.android",
+      "name": "CashPilotClub",
+      "summary": "See which earning apps run on this phone, without root, and tell CashPilotClub",
+      "repo": "GeiserX/CashPilot-android"
+    },
+    {
+      "pkgId": "com.casthor",
+      "name": "CasThor RTSP",
+      "summary": "Turn your phone into an RTSP surveillance camera",
+      "repo": "washaka81/CasThor-RTSP"
+    },
+    {
       "pkgId": "com.catalin.css_px_converter",
       "name": "PX:VW - converter",
       "summary": "PX:VW is necessary tool for adaptive design",
@@ -3941,7 +3971,7 @@
     {
       "pkgId": "com.chmouel.noisetimer",
       "name": "Noise Timer",
-      "summary": "Calming white, pink, and brown noise with a sleep timer",
+      "summary": "White, pink and brown noise with a sleep timer and offline sleep guides",
       "repo": "chmouel/noise-timer"
     },
     {
@@ -4545,6 +4575,12 @@
       "repo": "derdilla/blood-pressure-monitor-fl"
     },
     {
+      "pkgId": "com.desarrollodroide.adventurelog",
+      "name": "AdventureLog",
+      "summary": "Travel journal for your self-hosted AdventureLog server: places, trips, map.",
+      "repo": "DesarrolloAntonio/AdventureLog-Client"
+    },
+    {
       "pkgId": "com.desarrollodroide.pagekeeper",
       "name": "Shiori",
       "summary": "Requires your own Shiori server. Save links from any app and read offline.",
@@ -4887,6 +4923,12 @@
       "repo": "thekester/Droidrops"
     },
     {
+      "pkgId": "com.droidspaces.app",
+      "name": "Droidspaces",
+      "summary": "Real Linux distributions with their own init, on your rooted phone's kernel",
+      "repo": "ravindu644/Droidspaces-OSS"
+    },
+    {
       "pkgId": "com.dsalmun.luxalarm",
       "name": "Lux Alarm",
       "summary": "Wake up with light! This alarm can only be turned off when your room is bright",
@@ -4955,7 +4997,7 @@
     {
       "pkgId": "com.eblan.launcher",
       "name": "Yagni Launcher",
-      "summary": "Stock Android Launcher From Scratch",
+      "summary": "Privacy-first, lightweight Android launcher in Kotlin and Jetpack Compose",
       "repo": "T31n/YagniLauncher"
     },
     {
@@ -7251,6 +7293,12 @@
       "repo": "doniarifin/screen-off-timer"
     },
     {
+      "pkgId": "com.inputleaf.android",
+      "name": "Input Leaf",
+      "summary": "Use your PC's mouse and keyboard on your Android phone over Wi-Fi",
+      "repo": "anasvhora284/input-leaf"
+    },
+    {
       "pkgId": "com.inspiredandroid.braincup",
       "name": "Braincup - Brain Training",
       "summary": "Train your focus, memory and math skills.",
@@ -7485,6 +7533,12 @@
       "repo": "jeroen1602/lighthouse_pm"
     },
     {
+      "pkgId": "com.jestk.browser",
+      "name": "Prosto: Fast Browser & Adblock",
+      "summary": "Browser with a one-handed tab dock, workspaces and built-in ad blocking",
+      "repo": "Supscott/Prosto"
+    },
+    {
       "pkgId": "com.jherkenhoff.qalculate",
       "name": "Qalculate!",
       "summary": "Powerful and versatile multi-purpose calculator",
@@ -7549,6 +7603,12 @@
       "name": "Unlauncher",
       "summary": "Freedom from your phone - a clean and simple Android launcher experience!",
       "repo": "jkuester/unlauncher"
+    },
+    {
+      "pkgId": "com.jms1717.eightmblocal",
+      "name": "8mb.local",
+      "summary": "Compress videos offline to exact file sizes with hardware AV1, HEVC & H.264",
+      "repo": "JMS1717/8mb.local"
     },
     {
       "pkgId": "com.jmstudios.chibe",
@@ -7983,6 +8043,12 @@
       "repo": "Kunzisoft/KeePassDX"
     },
     {
+      "pkgId": "com.kuromusic",
+      "name": "KuroMusic",
+      "summary": "Open-source YouTube Music client with Material 3 UI, lyrics, and offline play.",
+      "repo": "KiritoAPT2/KuroMusic"
+    },
+    {
       "pkgId": "com.kylecorry.trail_sense",
       "name": "Trail Sense",
       "summary": "Use your phone's sensors to assist with wilderness treks",
@@ -8033,7 +8099,7 @@
     {
       "pkgId": "com.leadaxe.lxbox",
       "name": "L×Box: VPN & Proxy Client",
-      "summary": "VPN client: 12+ protocols, subscriptions, app routing, balancing, traffic stats",
+      "summary": "VPN client: 17 protocols, AI assistant, subscriptions, app routing, balancing",
       "repo": "Leadaxe/LxBox"
     },
     {
@@ -8101,6 +8167,12 @@
       "name": "Lens HRV",
       "summary": "Measure heart-rate variability with your phone camera, no extra sensors",
       "repo": "LensHRV/lenshrv-app"
+    },
+    {
+      "pkgId": "com.leonidshutov.purga.app",
+      "name": "Purga: Nature Sounds",
+      "summary": "Free, ad-free offline mixer with 48 nature sounds, sleep timer, and custom audio",
+      "repo": "LeonidShutov/Purga"
     },
     {
       "pkgId": "com.lesspass.android",
@@ -8661,6 +8733,12 @@
       "repo": "XilinJia/Life-Dots"
     },
     {
+      "pkgId": "com.mediasave",
+      "name": "MediaSave",
+      "summary": "Download photos and videos from Instagram, X, RedNote and Douyin",
+      "repo": "bidabrain/ig_downloader"
+    },
+    {
       "pkgId": "com.megamaced.crate",
       "name": "Crate",
       "summary": "Catalogue your physical media collection — stored on your own Nextcloud.",
@@ -9153,6 +9231,12 @@
       "repo": "bahaaTuffaha/Project-ClosetArchive"
     },
     {
+      "pkgId": "com.mycorrhizal.crm",
+      "name": "Mycorrhizal",
+      "summary": "Self-hosted personal CRM for the relationships you care about",
+      "repo": "DrewBrunning/mycorrhizal-crm"
+    },
+    {
       "pkgId": "com.myfinancemate",
       "name": "MyFinanceMate",
       "summary": "Privacy-first expense tracker via SMS parsing",
@@ -9531,6 +9615,12 @@
       "repo": "psic4t/nospeak"
     },
     {
+      "pkgId": "com.notayan.wallwidgy",
+      "name": "Wallwidgy",
+      "summary": "Minimalist wallpapers with built-in editor, effects, and auto-rotation",
+      "repo": "not-ayan/Wallwidgy_Android"
+    },
+    {
       "pkgId": "com.notcvnt.rknhardering",
       "name": "RKNHardering",
       "summary": "Detects VPN and proxy usage on Android using RKN methodology",
@@ -9748,8 +9838,8 @@
     },
     {
       "pkgId": "com.openapps.fintrack",
-      "name": "FinTrack - Expense, Money & Finance manager",
-      "summary": "Secure and Privacy-focused Money Manager",
+      "name": "FinTrack - Expense, Money & Finance manager (Xpent",
+      "summary": "Secure and Privacy-focused Money Manager - AKA Xpent",
       "repo": "Dozzeyy/FinTrack"
     },
     {
@@ -10167,6 +10257,12 @@
       "repo": "plhery/peek-delivery-tracker"
     },
     {
+      "pkgId": "com.plhery.scootradar",
+      "name": "ScootRadar: E-Scooter Map",
+      "summary": "Every rental e-scooter near you on one map. Find the closest, compare prices.",
+      "repo": "plhery/ScootRadar"
+    },
+    {
       "pkgId": "com.plum0.jabralibre",
       "name": "JabraLibre",
       "summary": "Offline ANC / HearThrough switcher and battery monitor for Jabra Elite 10",
@@ -10275,6 +10371,12 @@
       "repo": "flackbash/AudioAnchor"
     },
     {
+      "pkgId": "com.prashantsachan.postureguard",
+      "name": "Posture Guard",
+      "summary": "Offline posture monitor with tilt reminders, daily goals, and streak tracking.",
+      "repo": "prashantsachan98/BackStraightner"
+    },
+    {
       "pkgId": "com.prayer_times",
       "name": "Mihrab: The Muslim Companion",
       "summary": "Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla.",
@@ -10357,6 +10459,12 @@
       "name": "Volume Control",
       "summary": "Simple volume control application without unnecessary features",
       "repo": "punksta/volume_control_android"
+    },
+    {
+      "pkgId": "com.qomarhsn.pdfshelf",
+      "name": "PDFshelf",
+      "summary": "Offline PDF library and reader with search, highlights and backups.",
+      "repo": "qomarhsn/pdfshelf"
     },
     {
       "pkgId": "com.qq7te.totalrecall",
@@ -10647,6 +10755,12 @@
       "repo": "dpk404/remote-phone"
     },
     {
+      "pkgId": "com.rescripto.rescripto",
+      "name": "Rescripto",
+      "summary": "Rewrite and dictate text on your phone, in the tone you pick",
+      "repo": "Gr33nOps/Rescripto"
+    },
+    {
       "pkgId": "com.resolvecommunity.awaydoomscrollin",
       "name": "AwayDoomscrollin'",
       "summary": "Break the scrolling loop on Instagram, TikTok and YouTube",
@@ -10703,7 +10817,7 @@
     {
       "pkgId": "com.retekey",
       "name": "ReteKey",
-      "summary": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 760 KB, one permission.",
+      "summary": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 776 KB, one permission.",
       "repo": "rubidus-api/retekey_apk"
     },
     {
@@ -10885,6 +10999,12 @@
       "name": "Ezhuthola: Malayalam Keyboard",
       "summary": "Type Malayalam in Manglish. No ads, no tracking, no internet.",
       "repo": "rag-creation/ezhuthola"
+    },
+    {
+      "pkgId": "com.rr.numio.widgets",
+      "name": "Widgets by Numio",
+      "summary": "Home screen widgets with character. No ads, no tracking, no internet.",
+      "repo": "rag-creation/numio-widgets"
     },
     {
       "pkgId": "com.rrajath.grove",
@@ -11497,6 +11617,12 @@
       "name": "Hue Spill",
       "summary": "Fill the entire board with a single color.",
       "repo": "sidhant947/HueSpill"
+    },
+    {
+      "pkgId": "com.sidhant.hume",
+      "name": "Hume",
+      "summary": "FOSS app store combining F-Droid discovery with direct developer APK updates.",
+      "repo": "sidhant947/Hume"
     },
     {
       "pkgId": "com.sidhant.jigsaw",
@@ -12459,6 +12585,12 @@
       "repo": "5seunghoon/PreviewMaker"
     },
     {
+      "pkgId": "com.tiwee.media",
+      "name": "Tiwee",
+      "summary": "Watch live TV from around the world, or add your own playlist",
+      "repo": "neffex97/Tiwee"
+    },
+    {
       "pkgId": "com.tjEnterprises.phase10Counter",
       "name": "Phase10Counter",
       "summary": "Small App to keep track of your Phase10 game! Optimised for Phones and Tablets.",
@@ -12491,7 +12623,7 @@
     {
       "pkgId": "com.tokyoxpa3.androidproxy",
       "name": "5G Proxy Pro",
-      "summary": "Share your phone's 5G/4G over Wi-Fi via SOCKS5 proxy. No root, TCP/UDP, LAN-only",
+      "summary": "Share 5G/4G as a SOCKS5 proxy. No root, TCP/UDP, avoids hotspot detection.",
       "repo": "tokyoxpa3/5G-Proxy-Pro"
     },
     {
@@ -12737,7 +12869,7 @@
     {
       "pkgId": "com.twig.app",
       "name": "Twig",
-      "summary": "Dual-pane file manager: archives, SFTP, SMB, WebDAV, S3, restic, Jellyfin",
+      "summary": "Dual-pane file manager: SFTP, SMB, WebDAV, S3, NFS, restic, Jellyfin",
       "repo": "dev2ex/twig"
     },
     {
@@ -12755,7 +12887,7 @@
     {
       "pkgId": "com.tyraen.voicekeyboard",
       "name": "Voice Keyboard",
-      "summary": "Speech-to-text keyboard that uses your own Whisper API key",
+      "summary": "Speech-to-text (ASR) keyboard with offline dictation and gesture typing",
       "repo": "rustemar/voice-keyboard"
     },
     {
@@ -12911,7 +13043,7 @@
     {
       "pkgId": "com.vayunmathur.calendar",
       "name": "MA Calendar",
-      "summary": "The only fully-functional open-source calendar app with Material You",
+      "summary": "A fully-functional open-source calendar app with Material You",
       "repo": "vayun-mathur/Modern-Apps"
     },
     {
@@ -13177,6 +13309,12 @@
       "name": "Daily Diary",
       "summary": "A diary that starts with a blank page every day",
       "repo": "Voklen/Daily-Diary"
+    },
+    {
+      "pkgId": "com.vortessence.arithmeticus",
+      "name": "Arithmeticus Calculator",
+      "summary": "Scientific calculator with step-by-step solutions, exact results and 3D graphs",
+      "repo": "PcmciaKai/Arithmeticus-Calculator"
     },
     {
       "pkgId": "com.vortessence.mahjong",
@@ -14229,6 +14367,12 @@
       "repo": "m-froehlich/adaptkey"
     },
     {
+      "pkgId": "de.froehlichmedia.fetchling",
+      "name": "Fetchling",
+      "summary": "Downloads files for apps that have no internet permission",
+      "repo": "m-froehlich/fetchling"
+    },
+    {
       "pkgId": "de.georgsieber.ballbreak",
       "name": "BallBreak",
       "summary": "Minigame",
@@ -15195,6 +15339,12 @@
       "repo": "deckerst/aves"
     },
     {
+      "pkgId": "dedeadend.killmyapps",
+      "name": "Kill My Apps",
+      "summary": "Kill background processes to save battery & boost performance with Root/Shizuku",
+      "repo": "dedeadend/KillMyApps"
+    },
+    {
       "pkgId": "deltazero.amarok.foss",
       "name": "Amarok",
       "summary": "Hide your private Files and APPs with a single click.",
@@ -15525,6 +15675,12 @@
       "repo": "henriquecouto/calendar-sync"
     },
     {
+      "pkgId": "dev.heyari.ari",
+      "name": "Ari",
+      "summary": "An open-source voice assistant that runs on your phone. No account, no ads",
+      "repo": "ari-digital-assistant/ari-android"
+    },
+    {
       "pkgId": "dev.imranr.obtainium.fdroid",
       "name": "Obtainium",
       "summary": "Get Android app updates directly from the source",
@@ -15757,6 +15913,12 @@
       "name": "Note Chat",
       "summary": "Capture notes, ideas and tasks with a classifier that runs on your phone",
       "repo": "TarunB-Git/notes-that-learn"
+    },
+    {
+      "pkgId": "dev.notune.transcribe",
+      "name": "Offline Voice Input",
+      "summary": "Turn speech into text, entirely on your phone. No internet, no account.",
+      "repo": "notune/android_transcribe_app"
     },
     {
       "pkgId": "dev.obfusk.jiten",
@@ -16647,6 +16809,12 @@
       "repo": "nikosavola/immich-wear"
     },
     {
+      "pkgId": "fi.nikosavola.sofabell",
+      "name": "Sofabell: Gym Interval Timer",
+      "summary": "Workout timer for sets and rest, with big digits and sounds you can hear",
+      "repo": "nikosavola/Sofabell"
+    },
+    {
       "pkgId": "finance.valet",
       "name": "Valet",
       "summary": "The Bitcoin Lightning Wallet with Extra Features",
@@ -17247,6 +17415,12 @@
       "repo": "VoyageClient/Voyage"
     },
     {
+      "pkgId": "imbored.luna.station",
+      "name": "Luna Station",
+      "summary": "Turns a phone or tablet into a room device for Luna, the local AI agent",
+      "repo": "fswolf/luna-station-android"
+    },
+    {
       "pkgId": "in.arjsna.permissionchecker",
       "name": "Android Permissions",
       "summary": "Check requested permission details of all installed applications",
@@ -17321,7 +17495,7 @@
     {
       "pkgId": "info.dvkr.screenstream",
       "name": "ScreenStream",
-      "summary": "Stream your screen to web browsers (MJPEG) and RTSP players",
+      "summary": "Show your screen live in a browser, video player or VNC viewer",
       "repo": "dkrivoruchko/ScreenStream"
     },
     {
@@ -17701,6 +17875,12 @@
       "name": "Always On Clock",
       "summary": "An Always On Clock for Android.",
       "repo": "Raidenxd2/always_on_clock_normal"
+    },
+    {
+      "pkgId": "io.github.ar3ac.c4rds",
+      "name": "C4rds Wallet",
+      "summary": "Fast, offline-first and privacy-friendly loyalty card and barcode wallet.",
+      "repo": "ar3ac/c4rds"
     },
     {
       "pkgId": "io.github.artcraftandroid.lightcraft",
@@ -18339,6 +18519,12 @@
       "repo": "jqssun/android-gps-setter"
     },
     {
+      "pkgId": "io.github.jqssun.helium",
+      "name": "Titanium",
+      "summary": "Private, secure, open-source Chromium-based browser with support for extensions",
+      "repo": "jqssun/android-titanium-browser"
+    },
+    {
       "pkgId": "io.github.jqssun.maceditor",
       "name": "MAC Editor",
       "summary": "Securely edit Wi-Fi MAC address on Android.",
@@ -18431,7 +18617,7 @@
     {
       "pkgId": "io.github.lordofpolls.shellwave",
       "name": "Shellwave: SSH Client & SFTP",
-      "summary": "Open-source SSH client and terminal with SFTP, port forwarding and jump hosts",
+      "summary": "Open source SSH client and terminal with SFTP, tmux sessions and port forwarding",
       "repo": "LordOfPolls/Shellwave"
     },
     {
@@ -18621,6 +18807,12 @@
       "repo": "necrashter/frogue"
     },
     {
+      "pkgId": "io.github.nevesz.onehz",
+      "name": "OneHZ",
+      "summary": "Refresh-rate control for Samsung and Xiaomi/Redmi/POCO screens via Shizuku",
+      "repo": "neveSZ/onehz"
+    },
+    {
       "pkgId": "io.github.nikitasud.latentjam.kmp",
       "name": "LatentJam",
       "summary": "Local music player with an on-device recommender. No account, no network.",
@@ -18757,6 +18949,12 @@
       "name": "Airplane Scheduler",
       "summary": "Automatically switch airplane mode on a schedule",
       "repo": "probecat/airplane-scheduler-app"
+    },
+    {
+      "pkgId": "io.github.professorengineergit.tentako",
+      "name": "Tentako: Client for GitHub",
+      "summary": "Fast GitHub client: inbox, issues, pull requests, Actions, code and widgets",
+      "repo": "ProfessorEngineergit/tentako"
     },
     {
       "pkgId": "io.github.project_kaat.gpsdrelay",
@@ -18927,10 +19125,22 @@
       "repo": "sigmasd/folder-camera"
     },
     {
+      "pkgId": "io.github.sigmasd.llamachat",
+      "name": "Llama Chat",
+      "summary": "Chat with your own AI models: any OpenAI-compatible server, or llamatop",
+      "repo": "sigmaSd/llama-chat"
+    },
+    {
       "pkgId": "io.github.silinote",
       "name": "Silinote",
       "summary": "Single line notes",
       "repo": "seoulcodingcafe/Silinote"
+    },
+    {
+      "pkgId": "io.github.simon123h.jotter",
+      "name": "Jotter",
+      "summary": "Local-first kanban task manager backed by plain Markdown files",
+      "repo": "simon123h/Jotter"
     },
     {
       "pkgId": "io.github.sloppytopp.n0rma",
@@ -20671,6 +20881,12 @@
       "name": "Pocket2FA",
       "summary": "Secure 2FA code client of 2FAuth server that works offline",
       "repo": "gmag11/Pocket2FA"
+    },
+    {
+      "pkgId": "net.gokturka.xhermes",
+      "name": "XHermes",
+      "summary": "React Native (Hermes/JSC) JS hook, Rust/JSI FFI, Frida Gadget & REPL",
+      "repo": "GokturkA1/XHermes"
     },
     {
       "pkgId": "net.gsantner.dandelior",
@@ -22557,6 +22773,18 @@
       "repo": "HuzaifaKhalid1311/DropSauce"
     },
     {
+      "pkgId": "org.hddq.dotfilter",
+      "name": "DotFilter",
+      "summary": "Hide Location, Camera, and Microphone privacy indicators per app",
+      "repo": "hddq/dotfilter"
+    },
+    {
+      "pkgId": "org.hddq.launcher3.quicklaunch",
+      "name": "QuickLaunch",
+      "summary": "Press Enter in Launcher3 app drawer search to launch the first result",
+      "repo": "hddq/launcher3-quicklaunch"
+    },
+    {
       "pkgId": "org.headsetrewind",
       "name": "Headset Rewind",
       "summary": "Hold your headset's voice-command button to rewind active media",
@@ -22597,6 +22825,12 @@
       "name": "keepIT",
       "summary": "Notes, checklists and voice notes. Offline-first, synced on your own server.",
       "repo": "Richy1989/keepIT"
+    },
+    {
+      "pkgId": "org.hyperstarit.twentyfourseven",
+      "name": "24seven",
+      "summary": "Calendar and tasks, offline-first. Syncs with your own 24seven or CalDAV server.",
+      "repo": "Richy1989/24seven"
     },
     {
       "pkgId": "org.hzontal.tellaFOSS",
@@ -23235,6 +23469,12 @@
       "repo": "onionshare/onionshare-android"
     },
     {
+      "pkgId": "org.openbanners.app",
+      "name": "OpenBanners",
+      "summary": "Find, plan and walk Ingress mission banners, with your Bannergress lists.",
+      "repo": "Gamer1120/OpenBanners-App"
+    },
+    {
       "pkgId": "org.openbanners.overlay",
       "name": "OpenBanners Overlay",
       "summary": "Route map overlay and mission tracker for Ingress mission banners.",
@@ -23293,6 +23533,12 @@
       "name": "Open Map",
       "summary": "OpenStreetMap map viewer",
       "repo": "osmdroid/osmdroid"
+    },
+    {
+      "pkgId": "org.osmlocal.plans",
+      "name": "MY OSM",
+      "summary": "OpenStreetMap maps, live transit, offline navigation. No account, no tracking.",
+      "repo": "Gris-S/my-osm"
     },
     {
       "pkgId": "org.osservatorionessuno.bugbane.beta",
@@ -23389,6 +23635,12 @@
       "name": "PlayHex",
       "summary": "Play Hex board game online",
       "repo": "playhex/playhex"
+    },
+    {
+      "pkgId": "org.pocketnutrition",
+      "name": "Pocket Nutrition",
+      "summary": "Log your meals, home-cooked or store-bought, and see their nutrition",
+      "repo": "pocket-nutrition/android"
     },
     {
       "pkgId": "org.poul.bits.android",
@@ -23765,7 +24017,7 @@
     {
       "pkgId": "org.seishingakuen.shougibu",
       "name": "清正学園将棋部",
-      "summary": "Offline Shogi with an AlphaZero-style AI and eight opponents.",
+      "summary": "Offline Shogi with a Bonanza-method AI and eight opponents.",
       "repo": "hiroshiyui/SeiShinGakuen_ShougiBu"
     },
     {
@@ -24079,6 +24331,12 @@
       "name": "SyncMe - WebDAV Cloud Sync",
       "summary": "Sync your local data to cloud with offline encryption.",
       "repo": "Dozzeyy/SyncMe"
+    },
+    {
+      "pkgId": "org.veil.app",
+      "name": "Veil",
+      "summary": "Fast, open-source VPN client powered by veil-core",
+      "repo": "The-Veil-Foundation/veil-android"
     },
     {
       "pkgId": "org.veilproject.wallet",
@@ -25155,6 +25413,12 @@
       "repo": "aj3423/SpamBlocker"
     },
     {
+      "pkgId": "st.misa.menzomat",
+      "name": "Menzomat",
+      "summary": "Read your canteen card with your phone and see your paid meals and cash balance!",
+      "repo": "MikMik1011/menzomat"
+    },
+    {
       "pkgId": "stack.tower3d",
       "name": "Stack Tower 3D",
       "summary": "Stack sliding blocks into the tallest tower you can. One-tap 3D arcade.",
@@ -25415,7 +25679,7 @@
     {
       "pkgId": "tribixbite.cleverkeys",
       "name": "CleverKeys",
-      "summary": "Open-source gesture keyboard with Termux support",
+      "summary": "Private open-source keyboard: autocorrect, clipboard, Termux keys, swipe",
       "repo": "tribixbite/CleverKeys"
     },
     {
@@ -25519,6 +25783,12 @@
       "name": "SecondsClock",
       "summary": "Clock with seconds as widget or fullscreen",
       "repo": "rparkins999/AndroidSecondsClock"
+    },
+    {
+      "pkgId": "uk.gleissner.c64commander",
+      "name": "C64 Commander",
+      "summary": "Configure and control your Commodore 64 Ultimate over your local network",
+      "repo": "chrisgleissner/c64commander"
     },
     {
       "pkgId": "uk.me.amugofjava.anytime",
