@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:38:17.254Z",
-  "count": 4359,
+  "updatedAt": "2027-01-02T09:52:24.051Z",
+  "count": 4387,
   "apps": [
     {
       "pkgId": "InfinityLoop1309.NewPipeEnhanced",
@@ -129,6 +129,12 @@
       "repo": "nain-F49FF806/sharepaste.oo"
     },
     {
+      "pkgId": "am.cyberhayq.chat",
+      "name": "Tatrak XMPP messenger",
+      "summary": "XMPP messenger that encrypts your messages and media on the device",
+      "repo": "CyberHayq/Tatrak"
+    },
+    {
       "pkgId": "am.norayr.chromatika",
       "name": "Chromatika",
       "summary": "Apply film-inspired colour profiles to photos offline",
@@ -157,6 +163,12 @@
       "name": "FakeStandby",
       "summary": "Turn off your screen while keeping apps running",
       "repo": "JonasBernard/FakeStandby"
+    },
+    {
+      "pkgId": "andromedvn.heuristic.activity.tracker",
+      "name": "HAT",
+      "summary": "A privacy-first local activity tracker.",
+      "repo": "andromedvn/HAT"
     },
     {
       "pkgId": "app.agneldev.kochitransitgo",
@@ -253,12 +265,6 @@
       "name": "Trayzero: GTD Task Manager",
       "summary": "GTD inbox and weekly review. Work offline and sync tasks without an account.",
       "repo": "roman10/trayzero"
-    },
-    {
-      "pkgId": "app.cliphistory",
-      "name": "ClipHistory",
-      "summary": "Private clipboard history with an authorised Shizuku recorder",
-      "repo": "saroo98/cliphistory-android"
     },
     {
       "pkgId": "app.devswitch",
@@ -1329,6 +1335,12 @@
       "repo": "mattmccormick/phone-sense"
     },
     {
+      "pkgId": "ca.michaelmaguire.languages.dialett.rogn",
+      "name": "Dialett da Rögn",
+      "summary": "Dictionary, verbs, grammar and sayings in the dialect of Arogno, Ticino",
+      "repo": "michaelmaguire/languages-dialett-app"
+    },
+    {
       "pkgId": "ca.ramzan.delist",
       "name": "Delist",
       "summary": "Focus on the task at hand",
@@ -1477,6 +1489,12 @@
       "name": "Scripta",
       "summary": "Local-first Markdown notes with optional self-hosted sync",
       "repo": "rizzonicola/Scripta"
+    },
+    {
+      "pkgId": "cc.screenguard.mobile",
+      "name": "ScreenGuard",
+      "summary": "Manage your self-hosted ScreenGuard parental control server from your phone.",
+      "repo": "adambie/screenguard-mobile"
     },
     {
       "pkgId": "cc.skysparkle.fogwave",
@@ -1837,12 +1855,6 @@
       "name": "Battery Monitor",
       "summary": "Monitor your device's battery status in detail in real time",
       "repo": "tswistak/Battery-Monitor"
-    },
-    {
-      "pkgId": "com.Arturo254.opentune",
-      "name": "OpenTune",
-      "summary": "A YouTube Music client with Material Design 3, for Android",
-      "repo": "Arturo254/OpenTune"
     },
     {
       "pkgId": "com.Colota",
@@ -2293,6 +2305,12 @@
       "name": "LoopBoard",
       "summary": "Record, play and loop sounds",
       "repo": "AlexKang/loopboard"
+    },
+    {
+      "pkgId": "com.ali3nated0.rateme",
+      "name": "Rate Me!",
+      "summary": "Rate your favorite albums, song by song",
+      "repo": "ALi3naTEd0/RateMe"
     },
     {
       "pkgId": "com.alovoa.expo",
@@ -3826,9 +3844,15 @@
     },
     {
       "pkgId": "com.cashpilot.android",
-      "name": "CashPilotClub",
-      "summary": "See which earning apps run on this phone, without root, and tell CashPilotClub",
+      "name": "CashPilot Club",
+      "summary": "See which earning apps run on this phone, without root, and tell CashPilot Club",
       "repo": "GeiserX/CashPilot-android"
+    },
+    {
+      "pkgId": "com.castbridge",
+      "name": "CastBridge: Audio to Speakers",
+      "summary": "Stream your phone's audio to AirPlay speakers. No accounts, no ads.",
+      "repo": "wesleydeland/castbridge"
     },
     {
       "pkgId": "com.casthor",
@@ -4263,6 +4287,12 @@
       "repo": "crest247/FlickArrayKeyboard"
     },
     {
+      "pkgId": "com.crest247.flickbopomofo",
+      "name": "Flick注音輸入法",
+      "summary": "本輸入法的核心主打為Flick注音輸入模式，透過flick的方式拖曳按鍵，讓小螢幕能更好打字。",
+      "repo": "crest247/FlickBopomofo"
+    },
+    {
       "pkgId": "com.crome.forecastpoint",
       "name": "Point Forecast",
       "summary": "NWS point forecasts with maps, tides, and weather hazards",
@@ -4615,6 +4645,12 @@
       "name": "CleanSlate",
       "summary": "Protect your data anywhere anytime",
       "repo": "khalifarsm/botox-android"
+    },
+    {
+      "pkgId": "com.deutsia.pinfold",
+      "name": "Pinfold",
+      "summary": "Unofficial, ad-free app for browsing Pinterest",
+      "repo": "deutsia/pinfold"
     },
     {
       "pkgId": "com.dev.svn.psbdx",
@@ -5425,6 +5461,12 @@
       "name": "Vectura Garage: Car Maintenance & Fuel Log",
       "summary": "Track car maintenance, fuel, EV charging & costs – offline, private, no ads",
       "repo": "fearmikey/Vectura-Garage"
+    },
+    {
+      "pkgId": "com.fearmikey.projectreporter",
+      "name": "ProjectReporter",
+      "summary": "Document site visits with photos, rich notes, and PDF or Word export.",
+      "repo": "fearmikey/ProjectReporter"
     },
     {
       "pkgId": "com.feathertranskript.app",
@@ -7095,6 +7137,12 @@
       "repo": "HydeYYHH/litube"
     },
     {
+      "pkgId": "com.hifi.music",
+      "name": "HiFi",
+      "summary": "Hi-Res music streaming and player with synced lyrics and equalizer.",
+      "repo": "saferill/HiFi"
+    },
+    {
       "pkgId": "com.hifnawy.caffeinate",
       "name": "Caffeinate",
       "summary": "keep your phone's screen On while developing",
@@ -7915,6 +7963,12 @@
       "name": "Discuz Hub",
       "summary": "Lightweight Discuz! Android app",
       "repo": "kidozh/DiscuzHub"
+    },
+    {
+      "pkgId": "com.kim.oraclelettres",
+      "name": "Oracle of the Hebrew Letters",
+      "summary": "Meditate with the 22 Hebrew letters. Free, no ads, works offline.",
+      "repo": "fkim532-a11y/OracleDesLettres"
     },
     {
       "pkgId": "com.kim.oraclemarie",
@@ -8805,6 +8859,12 @@
       "repo": "EA2OY/MeshNavarra-Utility"
     },
     {
+      "pkgId": "com.mesmerverse.gantry",
+      "name": "Gantry",
+      "summary": "A private, one-handed launcher with an Airlock that seals away tracking apps",
+      "repo": "mesmerverse/gantry"
+    },
+    {
       "pkgId": "com.mesmerverse.weatherballoon",
       "name": "Weather Balloon",
       "summary": "One-screen weather: now, the next 24 hours, the next 7 days. No tracking.",
@@ -9075,6 +9135,12 @@
       "repo": "ashrafimostafa/Brick-Blast"
     },
     {
+      "pkgId": "com.mounsokdara.video_player",
+      "name": "Video Player",
+      "summary": "Local Material 3 video player with library, equalizer and advanced controls",
+      "repo": "mounsokdara/video-player"
+    },
+    {
       "pkgId": "com.mouzinho.pokebase",
       "name": "Pokébase",
       "summary": "Browse Pokémon and TCG cards with search, filtering, and offline caching.",
@@ -9247,6 +9313,12 @@
       "name": "Auto Off Bluetooth",
       "summary": "Automatically turn off bluetooth if disconnected",
       "repo": "Mystro256/autooffbluetooth"
+    },
+    {
+      "pkgId": "com.myuverr.codecobo",
+      "name": "Codecobo",
+      "summary": "Bluetooth codec switching, audio quality control and automatic profile restore",
+      "repo": "myuverr/codecobo"
     },
     {
       "pkgId": "com.mzhang.cleantimer",
@@ -9897,6 +9969,12 @@
       "repo": "deutsia/deutsia-radio"
     },
     {
+      "pkgId": "com.orbiscreen.android",
+      "name": "Orbiscreen",
+      "summary": "Turn a tablet or phone into a low-latency second monitor",
+      "repo": "shadow-x78/orbiscreen"
+    },
+    {
       "pkgId": "com.orgzlyrevived",
       "name": "Orgzly Revived",
       "summary": "Outliner for taking notes and managing to-do lists in Org-mode format",
@@ -10246,7 +10324,7 @@
     },
     {
       "pkgId": "com.pleaseinconvenienceme.pim",
-      "name": "PIM — Please Inconvenience Me",
+      "name": "PIM: App Blocker & Screen Time",
       "summary": "Fight phone addiction by making distracting apps inconvenient",
       "repo": "PleaseInconvenienceMe/pim"
     },
@@ -10377,6 +10455,12 @@
       "repo": "prashantsachan98/BackStraightner"
     },
     {
+      "pkgId": "com.prateekmahendrakar.metadatawiper",
+      "name": "Metadata Wiper",
+      "summary": "Remove location, device and date details from photos, videos, audio and PDFs",
+      "repo": "pmahend1/metadata-wiper"
+    },
+    {
       "pkgId": "com.prayer_times",
       "name": "Mihrab: The Muslim Companion",
       "summary": "Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla.",
@@ -10475,7 +10559,7 @@
     {
       "pkgId": "com.qralarm.app",
       "name": "NoChoice Alarm",
-      "summary": "Wake up with QR, math, drawing, memory or light challenges",
+      "summary": "Offline alarm clock with nine challenges, reminders and lo-fi sounds",
       "repo": "elementbrome/NoChoiceAlarm"
     },
     {
@@ -11167,6 +11251,12 @@
       "name": "IPTV Mine Pro",
       "summary": "Watch live TV channels, movies, and shows from M3U playlists.",
       "repo": "samyak2403/IPTVMine-Pro"
+    },
+    {
+      "pkgId": "com.samyak.neotube",
+      "name": "NeoTube",
+      "summary": "Ad-free video & music client with background play, downloads & SponsorBlock",
+      "repo": "samyak2403/NeoTube"
     },
     {
       "pkgId": "com.samyak.repostore",
@@ -12891,6 +12981,12 @@
       "repo": "rustemar/voice-keyboard"
     },
     {
+      "pkgId": "com.tzii.magicthemer",
+      "name": "Magic Themer",
+      "summary": "Turn installed Android icon packs into HONOR / MagicOS icon themes offline.",
+      "repo": "tzii/magic-themer"
+    },
+    {
       "pkgId": "com.tzii.thysttv",
       "name": "ThystTV",
       "summary": "Polished third-party Twitch client: floating chat, gestures, local stats",
@@ -13009,6 +13105,12 @@
       "name": "InstaDownload",
       "summary": "Download Instagram media to your device",
       "repo": "Orang-Studio/InstaDownload"
+    },
+    {
+      "pkgId": "com.valghora.shrimpl",
+      "name": "Shrimpl",
+      "summary": "Turn any website into a real Android app, built and signed on your device",
+      "repo": "Valghora/shrimpl"
     },
     {
       "pkgId": "com.vanillify.app",
@@ -13405,6 +13507,12 @@
       "name": "CarVita",
       "summary": "Personal assistant for managing and predicting your vehicle's maintenance needs.",
       "repo": "JeziL/carvita"
+    },
+    {
+      "pkgId": "com.wasimaster.wmchroma",
+      "name": "WM Color Picker",
+      "summary": "Pick colours from anywhere, build palettes, check contrast. No internet access.",
+      "repo": "wasi-master/wm-chroma"
     },
     {
       "pkgId": "com.wasimaster.wmkeyboard",
@@ -13965,6 +14073,12 @@
       "repo": "Public-Emergency-Codes/Contact"
     },
     {
+      "pkgId": "cool.jiyue.jiyue_mobile",
+      "name": "Jiyue Notes",
+      "summary": "Local-first Markdown & wikilink notes with multi-vault S3 and WebDAV sync.",
+      "repo": "limitcool/jiyue"
+    },
+    {
       "pkgId": "corewala.gemini.buran",
       "name": "Buran",
       "summary": "Simple Gemini browser for Android",
@@ -14401,6 +14515,12 @@
       "name": "Transportr - Public Transit",
       "summary": "Free Public Transport Assistant without Ads or Tracking",
       "repo": "grote/Transportr"
+    },
+    {
+      "pkgId": "de.gymmane.scanner",
+      "name": "GymMane Scanner",
+      "summary": "Scan food barcodes and send products to GymMane",
+      "repo": "KingMezzo/GymMane-Scanner"
     },
     {
       "pkgId": "de.hampager.dapnetmobile",
@@ -15527,7 +15647,7 @@
     {
       "pkgId": "dev.cosmoslab.boxbreathing",
       "name": "Box Breathing",
-      "summary": "Lightweight 60 KB box breathing timer that ticks the seconds out loud",
+      "summary": "Lightweight 70 KB box breathing timer that ticks the seconds out loud",
       "repo": "cosmoslab58/box-breathing"
     },
     {
@@ -16815,6 +16935,12 @@
       "repo": "nikosavola/Sofabell"
     },
     {
+      "pkgId": "fi.nikosavola.sofabell.tv",
+      "name": "Sofabell for Android TV",
+      "summary": "Gym interval timer for your TV, easy to read from across the room",
+      "repo": "nikosavola/Sofabell"
+    },
+    {
       "pkgId": "finance.valet",
       "name": "Valet",
       "summary": "The Bitcoin Lightning Wallet with Extra Features",
@@ -17194,8 +17320,8 @@
     },
     {
       "pkgId": "gift.dhamma.noapp.droid",
-      "name": "Not App",
-      "summary": "One icon, many shortcuts — a customizable command center for your home screen.",
+      "name": "Not App: Launcher in One Icon",
+      "summary": "One icon for all your shortcuts: apps, links and actions, one tap away.",
       "repo": "dhammagift/notApp"
     },
     {
@@ -18675,6 +18801,12 @@
       "repo": "marvinbaudach/reprise"
     },
     {
+      "pkgId": "io.github.massiveadam.massiveeq",
+      "name": "MassiveEQ",
+      "summary": "System-wide parametric playback EQ for Android with Shizuku",
+      "repo": "massiveadam/massiveeq"
+    },
+    {
       "pkgId": "io.github.melastore.shelf",
       "name": "Shelf",
       "summary": "Hide folders instantly behind a working decoy app. Root optional.",
@@ -19885,6 +20017,12 @@
       "name": "Denaro",
       "summary": "Private, offline personal finance with accounts, categories and insights.",
       "repo": "rfmariano/denaro"
+    },
+    {
+      "pkgId": "it.rfmariano.stet",
+      "name": "Stet",
+      "summary": "Private, on-device book ranking with duels, taste graphs, and reading plans.",
+      "repo": "rfmariano/stet"
     },
     {
       "pkgId": "it.rignanese.leo.slimfacebook",
@@ -21133,6 +21271,12 @@
       "name": "OpenPaperView",
       "summary": "An OpenPaper.work mobile companion designed to be usable offline",
       "repo": "bwt/OpenPaperView"
+    },
+    {
+      "pkgId": "net.pixelpen.journal",
+      "name": "Autumn",
+      "summary": "Journal and archive. Capture an entry in seconds, find it years later by when.",
+      "repo": "PIXEL-PEN/autumn"
     },
     {
       "pkgId": "net.pmarks.chromadoze",
@@ -22539,6 +22683,12 @@
       "repo": "Forkgram/TelegramAndroid"
     },
     {
+      "pkgId": "org.foss.downmuxer",
+      "name": "Downmuxer",
+      "summary": "Open source Android media downloader (yt-dlp) and converter (FFmpeg).",
+      "repo": "hussain-najeb/Downmuxer"
+    },
+    {
       "pkgId": "org.fossasia.badgemagic",
       "name": "Badge Magic",
       "summary": "Create Symbols and Text on LED Name Badges using Bluetooth",
@@ -23079,6 +23229,12 @@
       "repo": "koreader/koreader"
     },
     {
+      "pkgId": "org.kost.nmap.android.networkmapper",
+      "name": "NetworkMapper",
+      "summary": "Discover devices and services on your network with Nmap",
+      "repo": "kost/NetworkMapper"
+    },
+    {
       "pkgId": "org.kvj.habtproxy.fdroid.release",
       "name": "HA Bluetooth Proxy",
       "summary": "Home assistant Bluetooth proxy Companion",
@@ -23249,7 +23405,7 @@
     {
       "pkgId": "org.mensaplan.app",
       "name": "Mahlzeit",
-      "summary": "Browse meinIBS menus and set permissions for children across multiple accounts",
+      "summary": "Unofficial meinIBS app for weekly menus, meal orders and home screen widgets",
       "repo": "MadEyez/mensaplan-android"
     },
     {
@@ -23527,6 +23683,12 @@
       "name": "OpenTTD",
       "summary": "A simulation game based on the popular game \"Transport Tycoon Deluxe\"",
       "repo": "n-ice-community/commandergenius"
+    },
+    {
+      "pkgId": "org.opentubex.app",
+      "name": "OpenTubeX",
+      "summary": "YouTube client without ads, tracking cookies or a Google account",
+      "repo": "OpenTubeX/OpenTubeX"
     },
     {
       "pkgId": "org.osmdroid",
@@ -24967,6 +25129,12 @@
       "name": "DPI Tunnel v2",
       "summary": "Free, simple and serverless solution against censorship for Android",
       "repo": "nomoresat/DPITunnel-android"
+    },
+    {
+      "pkgId": "ru.glockapps.whereismymoney",
+      "name": "WhereIsMyMoney",
+      "summary": "Track spending in multiple currencies and forecast your month-end balance",
+      "repo": "DJ-Glock/WhereIsMyMoney"
     },
     {
       "pkgId": "ru.henridellal.dialer",
